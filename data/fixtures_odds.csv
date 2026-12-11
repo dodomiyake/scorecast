@@ -1,260 +1,100 @@
 Div,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgO25,AvgU25
-T1,11/12/2026,17:00,Corum,Amedspor,,,,,
-B1,11/12/2026,19:45,Genk,Oud-Heverlee Leuven,,,,,
-E1,11/12/2026,20:00,Bolton,Wrexham,,,,,
-T1,12/12/2026,10:30,Erzurumspor,Kasimpasa,,,,,
-E1,12/12/2026,12:30,Preston,Middlesbrough,,,,,
-E1,12/12/2026,12:30,QPR,Watford,,,,,
-E1,12/12/2026,12:30,Stoke,West Brom,,,,,
-T1,12/12/2026,13:00,Alanyaspor,Samsunspor,,,,,
-B1,12/12/2026,15:00,Kortrijk,Lommel SK,,,,,
-E0,12/12/2026,15:00,Arsenal,Bournemouth,,,,,
-E0,12/12/2026,15:00,Brighton,Everton,,,,,
-E0,12/12/2026,15:00,Coventry,Aston Villa,,,,,
-E0,12/12/2026,15:00,Crystal Palace,Man United,,,,,
-E0,12/12/2026,15:00,Fulham,Brentford,,,,,
-E0,12/12/2026,15:00,Hull,Tottenham,,,,,
-E0,12/12/2026,15:00,Ipswich,Newcastle,,,,,
-E0,12/12/2026,15:00,Liverpool,Leeds,,,,,
-E0,12/12/2026,15:00,Man City,Chelsea,,,,,
-E0,12/12/2026,15:00,Sunderland,Nott'm Forest,,,,,
-E1,12/12/2026,15:00,Blackburn,Derby,,,,,
-E1,12/12/2026,15:00,Cardiff,Southampton,,,,,
-E1,12/12/2026,15:00,Charlton,Swansea,,,,,
-E1,12/12/2026,15:00,Lincoln,Norwich,,,,,
-E1,12/12/2026,15:00,Portsmouth,Birmingham,,,,,
-E1,12/12/2026,15:00,Sheffield United,Burnley,,,,,
-E1,12/12/2026,15:00,West Ham,Bristol City,,,,,
-E1,12/12/2026,15:00,Wolves,Millwall,,,,,
-SC0,12/12/2026,15:00,Dundee United,St Mirren,,,,,
-SC0,12/12/2026,15:00,Falkirk,Aberdeen,,,,,
-SC0,12/12/2026,15:00,Kilmarnock,Dundee,,,,,
-SC0,12/12/2026,15:00,St Johnstone,Rangers,,,,,
-T1,12/12/2026,16:00,Eyupspor,Galatasaray,,,,,
-N1,12/12/2026,16:30,Utrecht,For Sittard,,,,,
-B1,12/12/2026,17:15,RAAL La Louviere,Antwerp,,,,,
-N1,12/12/2026,18:45,Heerenveen,Go Ahead Eagles,,,,,
-B1,12/12/2026,19:45,Beveren,Cercle Brugge,,,,,
-B1,12/12/2026,19:45,Waregem,Standard,,,,,
-N1,12/12/2026,21:00,Zwolle,Excelsior,,,,,
-D1,12/12/2026,TBC,Dortmund,Augsburg,,,,,
-D1,12/12/2026,TBC,FC Koln,RB Leipzig,,,,,
-D1,12/12/2026,TBC,Hoffenheim,Bayern Munich,,,,,
-D1,12/12/2026,TBC,M'gladbach,Ein Frankfurt,,,,,
-D1,12/12/2026,TBC,Mainz,Freiburg,,,,,
-D1,12/12/2026,TBC,Stuttgart,Union Berlin,,,,,
-D1,12/12/2026,TBC,Werder Bremen,Leverkusen,,,,,
-F1,12/12/2026,TBC,Angers,Strasbourg,,,,,
-F1,12/12/2026,TBC,Auxerre,Toulouse,,,,,
-F1,12/12/2026,TBC,Brest,Troyes,,,,,
-F1,12/12/2026,TBC,Le Havre,Le Mans,,,,,
-F1,12/12/2026,TBC,Lorient,Lille,,,,,
-F1,12/12/2026,TBC,Nice,Lens,,,,,
-F1,12/12/2026,TBC,Paris SG,Paris FC,,,,,
-F1,12/12/2026,TBC,Rennes,Monaco,,,,,
-T1,13/12/2026,10:30,Kocaelispor,Genclerbirligi,,,,,
-N1,13/12/2026,12:15,PSV Eindhoven,Telstar,,,,,
-B1,13/12/2026,12:30,Anderlecht,Charleroi,,,,,
-T1,13/12/2026,13:00,Goztep,Konyaspor,,,,,
-T1,13/12/2026,13:00,Rizespor,Buyuksehyr,,,,,
-N1,13/12/2026,14:30,Groningen,Feyenoord,,,,,
-N1,13/12/2026,14:30,Willem II,Den Haag,,,,,
-B1,13/12/2026,15:00,Club Brugge,Westerlo,,,,,
-SC0,13/12/2026,15:00,Celtic,Hibernian,,,,,
-SC0,13/12/2026,15:00,Hearts,Motherwell,,,,,
-T1,13/12/2026,16:00,Fenerbahce,Trabzonspor,,,,,
-N1,13/12/2026,16:45,AZ Alkmaar,Nijmegen,,,,,
-B1,13/12/2026,17:30,Mechelen,St. Gilloise,,,,,
-B1,13/12/2026,18:15,Gent,St Truiden,,,,,
-N1,13/12/2026,20:00,Ajax,Cambuur,,,,,
-F1,13/12/2026,20:45,Lyon,Marseille,,,,,
-I1,13/12/2026,TBC,Atalanta,Genoa,,,,,
-I1,13/12/2026,TBC,Cagliari,Venezia,,,,,
-I1,13/12/2026,TBC,Como,Bologna,,,,,
-I1,13/12/2026,TBC,Inter,Torino,,,,,
-I1,13/12/2026,TBC,Juventus,Monza,,,,,
-I1,13/12/2026,TBC,Lazio,Roma,,,,,
-I1,13/12/2026,TBC,Lecce,Sassuolo,,,,,
-I1,13/12/2026,TBC,Napoli,Milan,,,,,
-I1,13/12/2026,TBC,Parma,Fiorentina,,,,,
-I1,13/12/2026,TBC,Udinese,Frosinone,,,,,
-P1,13/12/2026,TBC,Academico Viseu,Arouca,,,,,
-P1,13/12/2026,TBC,Benfica,Sp Braga,,,,,
-P1,13/12/2026,TBC,Casa Pia,Nacional,,,,,
-P1,13/12/2026,TBC,Estoril,Santa Clara,,,,,
-P1,13/12/2026,TBC,Gil Vicente,Sp Lisbon,,,,,
-P1,13/12/2026,TBC,Guimaraes,Alverca,,,,,
-P1,13/12/2026,TBC,Maritimo,Rio Ave,,,,,
-P1,13/12/2026,TBC,Moreirense,Famalicao,,,,,
-P1,13/12/2026,TBC,Porto,Estrela,,,,,
-SP1,13/12/2026,TBC,Ath Madrid,Valencia,,,,,
-SP1,13/12/2026,TBC,Elche,Sevilla,,,,,
-SP1,13/12/2026,TBC,Espanol,Celta,,,,,
-SP1,13/12/2026,TBC,Levante,Alaves,,,,,
-SP1,13/12/2026,TBC,Malaga,Barcelona,,,,,
-SP1,13/12/2026,TBC,Real Madrid,Osasuna,,,,,
-SP1,13/12/2026,TBC,Sociedad,Getafe,,,,,
-SP1,13/12/2026,TBC,Villarreal,Vallecano,,,,,
-T1,14/12/2026,17:00,Gaziantep,Besiktas,,,,,
-T1,18/12/2026,17:00,Amedspor,Goztep,,,,,
-T1,18/12/2026,17:00,Kasimpasa,Fenerbahce,,,,,
-B1,18/12/2026,19:45,Antwerp,Oud-Heverlee Leuven,,,,,
-E1,18/12/2026,20:00,West Brom,Sheffield United,,,,,
-N1,18/12/2026,20:00,Telstar,Willem II,,,,,
-T1,19/12/2026,10:30,Konyaspor,Eyupspor,,,,,
-E1,19/12/2026,12:30,Birmingham,West Ham,,,,,
-E1,19/12/2026,12:30,Bristol City,Cardiff,,,,,
-E1,19/12/2026,12:30,Millwall,Charlton,,,,,
-E1,19/12/2026,12:30,Swansea,Preston,,,,,
-E1,19/12/2026,12:30,Watford,Bolton,,,,,
-T1,19/12/2026,13:00,Buyuksehyr,Erzurumspor,,,,,
-B1,19/12/2026,15:00,Beveren,Mechelen,,,,,
-E0,19/12/2026,15:00,Arsenal,Man United,,,,,
-E0,19/12/2026,15:00,Bournemouth,Coventry,,,,,
-E0,19/12/2026,15:00,Brentford,Newcastle,,,,,
-E0,19/12/2026,15:00,Brighton,Ipswich,,,,,
-E0,19/12/2026,15:00,Chelsea,Aston Villa,,,,,
-E0,19/12/2026,15:00,Leeds,Fulham,,,,,
-E0,19/12/2026,15:00,Liverpool,Tottenham,,,,,
-E0,19/12/2026,15:00,Man City,Hull,,,,,
-E0,19/12/2026,15:00,Nott'm Forest,Everton,,,,,
-E0,19/12/2026,15:00,Sunderland,Crystal Palace,,,,,
-E1,19/12/2026,15:00,Burnley,Stoke,,,,,
-E1,19/12/2026,15:00,Derby,Lincoln,,,,,
-E1,19/12/2026,15:00,Middlesbrough,Portsmouth,,,,,
-E1,19/12/2026,15:00,Norwich,Wolves,,,,,
-E1,19/12/2026,15:00,Southampton,Blackburn,,,,,
-E1,19/12/2026,15:00,Wrexham,QPR,,,,,
-SC0,19/12/2026,15:00,Aberdeen,Celtic,,,,,
-SC0,19/12/2026,15:00,Dundee United,Kilmarnock,,,,,
-SC0,19/12/2026,15:00,Hibernian,St Johnstone,,,,,
-SC0,19/12/2026,15:00,Motherwell,Dundee,,,,,
-SC0,19/12/2026,15:00,St Mirren,Falkirk,,,,,
-T1,19/12/2026,16:00,Galatasaray,Alanyaspor,,,,,
-N1,19/12/2026,16:30,Excelsior,AZ Alkmaar,,,,,
-B1,19/12/2026,17:15,Cercle Brugge,Waregem,,,,,
-N1,19/12/2026,18:45,For Sittard,Sparta Rotterdam,,,,,
-B1,19/12/2026,19:45,Charleroi,Genk,,,,,
-B1,19/12/2026,19:45,Lommel SK,RAAL La Louviere,,,,,
-N1,19/12/2026,21:00,Utrecht,Heerenveen,,,,,
-D1,19/12/2026,TBC,Bayern Munich,Werder Bremen,,,,,
-D1,19/12/2026,TBC,Freiburg,Stuttgart,,,,,
-D1,19/12/2026,TBC,Leverkusen,Ein Frankfurt,,,,,
-D1,19/12/2026,TBC,Mainz,FC Koln,,,,,
-D1,19/12/2026,TBC,RB Leipzig,Dortmund,,,,,
-D1,19/12/2026,TBC,Union Berlin,Hoffenheim,,,,,
-T1,20/12/2026,10:30,Genclerbirligi,Corum,,,,,
-N1,20/12/2026,12:15,Nijmegen,Den Haag,,,,,
-B1,20/12/2026,12:30,Standard,Anderlecht,,,,,
-T1,20/12/2026,13:00,Samsunspor,Gaziantep,,,,,
-N1,20/12/2026,14:30,Cambuur,Groningen,,,,,
-N1,20/12/2026,14:30,Feyenoord,Twente,,,,,
-B1,20/12/2026,15:00,St Truiden,Kortrijk,,,,,
-SC0,20/12/2026,15:00,Rangers,Hearts,,,,,
-T1,20/12/2026,16:00,Besiktas,Rizespor,,,,,
-N1,20/12/2026,16:45,Go Ahead Eagles,Ajax,,,,,
-B1,20/12/2026,17:30,St. Gilloise,Club Brugge,,,,,
-B1,20/12/2026,18:15,Westerlo,Gent,,,,,
-N1,20/12/2026,20:00,PSV Eindhoven,Zwolle,,,,,
-I1,20/12/2026,TBC,Atalanta,Napoli,,,,,
-I1,20/12/2026,TBC,Fiorentina,Bologna,,,,,
-I1,20/12/2026,TBC,Frosinone,Lazio,,,,,
-I1,20/12/2026,TBC,Genoa,Udinese,,,,,
-I1,20/12/2026,TBC,Lecce,Inter,,,,,
-I1,20/12/2026,TBC,Milan,Como,,,,,
-I1,20/12/2026,TBC,Roma,Juventus,,,,,
-I1,20/12/2026,TBC,Sassuolo,Parma,,,,,
-I1,20/12/2026,TBC,Torino,Cagliari,,,,,
-I1,20/12/2026,TBC,Venezia,Monza,,,,,
-P1,20/12/2026,TBC,Alverca,Gil Vicente,,,,,
-P1,20/12/2026,TBC,Arouca,Casa Pia,,,,,
-P1,20/12/2026,TBC,Estrela,Maritimo,,,,,
-P1,20/12/2026,TBC,Famalicao,Porto,,,,,
-P1,20/12/2026,TBC,Nacional,Moreirense,,,,,
-P1,20/12/2026,TBC,Rio Ave,Benfica,,,,,
-P1,20/12/2026,TBC,Santa Clara,Guimaraes,,,,,
-P1,20/12/2026,TBC,Sp Braga,Academico Viseu,,,,,
-P1,20/12/2026,TBC,Sp Lisbon,Estoril,,,,,
-SP1,20/12/2026,TBC,Alaves,Elche,,,,,
-SP1,20/12/2026,TBC,Ath Bilbao,Betis,,,,,
-SP1,20/12/2026,TBC,Barcelona,Sociedad,,,,,
-SP1,20/12/2026,TBC,Celta,Ath Madrid,,,,,
-SP1,20/12/2026,TBC,Getafe,Levante,,,,,
-SP1,20/12/2026,TBC,Osasuna,Villarreal,,,,,
-SP1,20/12/2026,TBC,Valencia,Espanol,,,,,
-SP1,20/12/2026,TBC,Vallecano,Malaga,,,,,
-T1,21/12/2026,17:00,Trabzonspor,Kocaelispor,,,,,
-B1,26/12/2026,12:30,Club Brugge,Charleroi,,,,,
-E0,26/12/2026,12:30,Aston Villa,Leeds,,,,,
-E1,26/12/2026,12:30,Bolton,Burnley,,,,,
-E1,26/12/2026,12:30,Sheffield United,Middlesbrough,,,,,
-B1,26/12/2026,15:00,Kortrijk,Cercle Brugge,,,,,
-E0,26/12/2026,15:00,Everton,Sunderland,,,,,
-E0,26/12/2026,15:00,Fulham,Brighton,,,,,
-E0,26/12/2026,15:00,Ipswich,Brentford,,,,,
-E0,26/12/2026,15:00,Tottenham,Bournemouth,,,,,
-E1,26/12/2026,15:00,Blackburn,Birmingham,,,,,
-E1,26/12/2026,15:00,Cardiff,Millwall,,,,,
-E1,26/12/2026,15:00,Charlton,Southampton,,,,,
-E1,26/12/2026,15:00,Lincoln,West Brom,,,,,
-E1,26/12/2026,15:00,Portsmouth,Watford,,,,,
-E1,26/12/2026,15:00,Preston,Derby,,,,,
-E1,26/12/2026,15:00,QPR,Bristol City,,,,,
-E1,26/12/2026,15:00,Stoke,Wrexham,,,,,
-E1,26/12/2026,15:00,West Ham,Norwich,,,,,
-E1,26/12/2026,15:00,Wolves,Swansea,,,,,
-SC0,26/12/2026,15:00,Celtic,Motherwell,,,,,
-SC0,26/12/2026,15:00,Dundee,St Mirren,,,,,
-SC0,26/12/2026,15:00,Falkirk,Dundee United,,,,,
-SC0,26/12/2026,15:00,St Johnstone,Aberdeen,,,,,
-B1,26/12/2026,17:15,Oud-Heverlee Leuven,Westerlo,,,,,
-E0,26/12/2026,17:30,Hull,Liverpool,,,,,
-SC0,26/12/2026,17:45,Kilmarnock,Rangers,,,,,
-B1,26/12/2026,19:45,RAAL La Louviere,Beveren,,,,,
-B1,26/12/2026,19:45,Standard,St. Gilloise,,,,,
-E0,26/12/2026,20:00,Newcastle,Man City,,,,,
-SC0,27/12/2026,12:00,Hearts,Hibernian,,,,,
-B1,27/12/2026,12:30,Anderlecht,St Truiden,,,,,
-E0,27/12/2026,14:00,Coventry,Chelsea,,,,,
-B1,27/12/2026,15:00,Genk,Lommel SK,,,,,
-E0,27/12/2026,16:30,Man United,Nott'm Forest,,,,,
-B1,27/12/2026,17:30,Gent,Antwerp,,,,,
-B1,27/12/2026,18:15,Mechelen,Waregem,,,,,
-E0,27/12/2026,19:00,Crystal Palace,Arsenal,,,,,
-P1,27/12/2026,TBC,Benfica,Sp Lisbon,,,,,
-P1,27/12/2026,TBC,Casa Pia,Famalicao,,,,,
-P1,27/12/2026,TBC,Estoril,Alverca,,,,,
-P1,27/12/2026,TBC,Gil Vicente,Arouca,,,,,
-P1,27/12/2026,TBC,Guimaraes,Rio Ave,,,,,
-P1,27/12/2026,TBC,Maritimo,Sp Braga,,,,,
-P1,27/12/2026,TBC,Moreirense,Academico Viseu,,,,,
-P1,27/12/2026,TBC,Porto,Nacional,,,,,
-P1,27/12/2026,TBC,Santa Clara,Estrela,,,,,
-E1,29/12/2026,18:00,Wrexham,Blackburn,,,,,
-E0,29/12/2026,19:30,Hull,Leeds,,,,,
-E0,29/12/2026,19:30,Tottenham,Brighton,,,,,
-E1,29/12/2026,19:45,Birmingham,Cardiff,,,,,
-E1,29/12/2026,19:45,Bristol City,Stoke,,,,,
-E1,29/12/2026,19:45,Burnley,Lincoln,,,,,
-E1,29/12/2026,19:45,Derby,Sheffield United,,,,,
-E1,29/12/2026,19:45,Middlesbrough,Bolton,,,,,
-E1,29/12/2026,19:45,Millwall,Portsmouth,,,,,
-E1,29/12/2026,19:45,Norwich,Charlton,,,,,
-E1,29/12/2026,19:45,Swansea,QPR,,,,,
-E1,29/12/2026,19:45,Watford,Wolves,,,,,
-E1,29/12/2026,19:45,West Brom,Preston,,,,,
-E0,29/12/2026,20:15,Everton,Man City,,,,,
-E1,29/12/2026,20:15,Southampton,West Ham,,,,,
-E0,30/12/2026,19:30,Coventry,Brentford,,,,,
-E0,30/12/2026,19:30,Crystal Palace,Bournemouth,,,,,
-E0,30/12/2026,19:30,Fulham,Arsenal,,,,,
-E0,30/12/2026,19:30,Man United,Sunderland,,,,,
-E0,30/12/2026,19:30,Newcastle,Nott'm Forest,,,,,
-SC0,30/12/2026,19:45,Aberdeen,Motherwell,,,,,
-SC0,30/12/2026,19:45,Dundee United,Celtic,,,,,
-SC0,30/12/2026,19:45,Hibernian,St Mirren,,,,,
-SC0,30/12/2026,19:45,Kilmarnock,Falkirk,,,,,
-SC0,30/12/2026,19:45,Rangers,Dundee,,,,,
-SC0,30/12/2026,19:45,St Johnstone,Hearts,,,,,
-E0,30/12/2026,20:15,Aston Villa,Liverpool,,,,,
-E0,30/12/2026,20:15,Ipswich,Chelsea,,,,,
+T1,11/12/2026,17:00,Corum,Amedspor,2.4,3.34,2.71,1.75,1.98
+D1,11/12/2026,19:30,Hamburg,Schalke 04,2.22,3.48,3.03,1.7,2.08
+B1,11/12/2026,19:45,Genk,Oud-Heverlee Leuven,1.57,4.13,4.95,1.57,2.28
+F1,11/12/2026,19:45,Auxerre,Toulouse,3.92,3.67,1.85,1.72,2.05
+I1,11/12/2026,19:45,Udinese,Frosinone,2.92,3.69,2.23,1.55,2.37
+E1,11/12/2026,20:00,Bolton,Wrexham,2.77,3.15,2.57,2.13,1.67
+SP1,11/12/2026,20:00,Elche,Sevilla,3.85,3.51,1.92,1.86,1.87
+P1,11/12/2026,20:15,Academico Viseu,Arouca,2.73,3.25,2.48,1.9,1.82
+T1,12/12/2026,10:30,Erzurumspor,Kasimpasa,2.45,3.21,2.74,2,1.74
+E1,12/12/2026,12:30,Preston,Middlesbrough,6.34,4.67,1.44,1.53,2.41
+E1,12/12/2026,12:30,QPR,Watford,1.51,4.26,5.68,1.64,2.18
+E1,12/12/2026,12:30,Stoke,West Brom,2.78,3.17,2.53,2.1,1.69
+SP1,12/12/2026,13:00,Levante,Alaves,2.62,3.32,2.62,1.89,1.85
+T1,12/12/2026,13:00,Alanyaspor,Samsunspor,2.31,3.32,2.83,1.81,1.92
+I1,12/12/2026,14:00,Cagliari,Venezia,2.59,3.19,2.74,2.03,1.74
+D1,12/12/2026,14:30,Dortmund,Augsburg,1.53,4.69,5.04,1.37,2.95
+D1,12/12/2026,14:30,FC Koln,RB Leipzig,3.54,4.04,1.86,1.37,2.98
+D1,12/12/2026,14:30,Paderborn,Elversberg,2.29,3.7,2.79,1.49,2.53
+D1,12/12/2026,14:30,Stuttgart,Union Berlin,1.38,5.19,6.61,1.36,3.01
+B1,12/12/2026,15:00,Kortrijk,Lommel SK,2.13,3.58,3.01,1.58,2.26
+E0,12/12/2026,15:00,Fulham,Brentford,3.01,3.48,2.25,1.71,2.06
+E0,12/12/2026,15:00,Ipswich,Newcastle,3.51,3.57,2,1.66,2.14
+E0,12/12/2026,15:00,Liverpool,Leeds,1.83,3.71,3.96,1.71,2.06
+E1,12/12/2026,15:00,Blackburn,Derby,2.24,3.34,3.1,1.94,1.8
+E1,12/12/2026,15:00,Cardiff,Southampton,2.81,3.89,2.18,1.35,3.06
+E1,12/12/2026,15:00,Charlton,Swansea,3.14,3.39,2.19,1.86,1.86
+E1,12/12/2026,15:00,Portsmouth,Birmingham,2.9,3.23,2.39,2.06,1.71
+E1,12/12/2026,15:00,Sheffield United,Burnley,1.83,3.69,3.99,1.73,2.03
+E1,12/12/2026,15:00,West Ham,Bristol City,1.42,4.67,6.55,1.54,2.39
+E1,12/12/2026,15:00,Wolves,Millwall,1.45,4.46,6.33,1.62,2.21
+SC0,12/12/2026,15:00,Dundee United,St Mirren,1.62,4.29,4.46,1.41,2.75
+SC0,12/12/2026,15:00,Falkirk,Aberdeen,2.34,3.43,2.8,1.72,2.04
+SC0,12/12/2026,15:00,Kilmarnock,Dundee,1.91,3.7,3.53,1.6,2.23
+SP1,12/12/2026,15:15,Villarreal,Vallecano,1.63,4.16,4.72,1.53,2.39
+N1,12/12/2026,15:30,Utrecht,For Sittard,1.67,3.97,4.43,1.53,2.39
+P1,12/12/2026,15:30,Estoril,Santa Clara,2.79,3.19,2.45,2.02,1.73
+T1,12/12/2026,16:00,Eyupspor,Galatasaray,14.22,7.99,1.13,1.33,3.12
+F1,12/12/2026,16:15,Paris SG,Paris FC,1.42,4.89,6.29,1.45,2.63
+I1,12/12/2026,17:00,Lecce,Sassuolo,2.55,3.4,2.64,1.76,2
+B1,12/12/2026,17:15,RAAL La Louviere,Antwerp,2.29,3.36,2.88,1.84,1.87
+D1,12/12/2026,17:30,M'gladbach,Ein Frankfurt,2.88,3.84,2.18,1.36,2.97
+E0,12/12/2026,17:30,Man City,Chelsea,1.59,4.43,4.77,1.41,2.76
+SP1,12/12/2026,17:30,Malaga,Barcelona,16.94,10.13,1.11,1.2,4.28
+N1,12/12/2026,17:45,Heerenveen,Go Ahead Eagles,1.67,4.2,4.21,1.37,2.89
+P1,12/12/2026,18:00,Maritimo,Rio Ave,2.06,3.32,3.43,1.97,1.76
+B1,12/12/2026,19:45,Beveren,Cercle Brugge,2.32,3.44,2.78,1.67,2.1
+B1,12/12/2026,19:45,Waregem,Standard,2.52,3.43,2.55,1.68,2.09
+F1,12/12/2026,19:45,Angers,Strasbourg,3.74,3.69,1.89,1.64,2.18
+F1,12/12/2026,19:45,Brest,Troyes,1.75,3.74,4.37,1.77,1.98
+F1,12/12/2026,19:45,Le Havre,Le Mans,2.75,3.35,2.46,1.82,1.91
+F1,12/12/2026,19:45,Nice,Lens,2.31,3.59,2.81,1.59,2.27
+I1,12/12/2026,19:45,Como,Bologna,1.59,3.95,5.54,1.76,2
+N1,12/12/2026,20:00,Zwolle,Excelsior,2.31,3.46,2.82,1.67,2.1
+SP1,12/12/2026,20:00,Betis,Santander,1.42,5.15,5.94,1.26,3.64
+P1,12/12/2026,20:30,Gil Vicente,Sp Lisbon,4.62,3.91,1.66,1.74,2.01
+T1,13/12/2026,10:30,Kocaelispor,Genclerbirligi,1.74,3.61,4.26,1.86,1.85
+N1,13/12/2026,11:15,PSV Eindhoven,Telstar,1.11,9.44,15.94,1.17,4.59
+I1,13/12/2026,11:30,Lazio,Roma,3.44,3.58,2.02,1.58,2.29
+B1,13/12/2026,12:30,Anderlecht,Charleroi,1.77,3.74,3.99,1.67,2.11
+SP1,13/12/2026,13:00,Ath Madrid,Valencia,1.31,5.23,8.92,1.64,2.17
+T1,13/12/2026,13:00,Goztep,Konyaspor,1.88,3.44,3.77,1.87,1.84
+T1,13/12/2026,13:00,Rizespor,Buyuksehyr,2.14,3.73,2.85,1.42,2.67
+N1,13/12/2026,13:30,Groningen,Feyenoord,3.23,3.91,1.95,1.39,2.84
+N1,13/12/2026,13:30,Willem II,Den Haag,2.72,3.52,2.35,1.62,2.19
+E0,13/12/2026,14:00,Arsenal,Bournemouth,1.58,4.03,5.42,1.75,2.01
+E0,13/12/2026,14:00,Brighton,Everton,1.69,3.92,4.6,1.68,2.11
+E0,13/12/2026,14:00,Sunderland,Nott'm Forest,3.68,3.11,2.12,2.32,1.56
+E1,13/12/2026,14:00,Lincoln,Norwich,3.35,3.63,2.01,1.73,2.03
+F1,13/12/2026,14:00,Lorient,Lille,2.95,3.11,2.45,2.29,1.57
+I1,13/12/2026,14:00,Inter,Torino,1.23,6.56,10.11,1.37,2.96
+D1,13/12/2026,14:30,Mainz,Freiburg,2.35,3.48,2.81,1.69,2.09
+B1,13/12/2026,15:00,Club Brugge,Westerlo,1.19,7.37,9.77,1.19,4.28
+SC0,13/12/2026,15:00,Hearts,Motherwell,1.52,4.42,5.21,1.5,2.48
+SP1,13/12/2026,15:15,La Coruna,Ath Bilbao,3.26,3.36,2.15,1.91,1.82
+P1,13/12/2026,15:30,Casa Pia,Nacional,2.23,3.14,3.21,2.16,1.64
+P1,13/12/2026,15:30,Moreirense,Famalicao,3.28,3.09,2.22,2.22,1.6
+N1,13/12/2026,15:45,AZ Alkmaar,Nijmegen,1.6,4.42,4.44,1.34,3.06
+T1,13/12/2026,16:00,Fenerbahce,Trabzonspor,1.74,4.03,3.79,1.41,2.74
+F1,13/12/2026,16:15,Rennes,Monaco,2.35,3.55,2.76,1.59,2.27
+D1,13/12/2026,16:30,Hoffenheim,Bayern Munich,3.84,4.27,1.74,1.28,3.47
+E0,13/12/2026,16:30,Coventry,Aston Villa,3.63,3.56,1.96,1.61,2.23
+I1,13/12/2026,17:00,Parma,Fiorentina,5.45,4.15,1.56,1.7,2.09
+B1,13/12/2026,17:30,Mechelen,St. Gilloise,6.61,4.61,1.4,1.58,2.25
+SP1,13/12/2026,17:30,Sociedad,Getafe,1.53,4.17,5.81,1.75,1.99
+P1,13/12/2026,18:00,Guimaraes,Alverca,1.93,3.43,3.71,1.92,1.81
+B1,13/12/2026,18:15,Gent,St Truiden,2.18,3.48,2.96,1.68,2.08
+D1,13/12/2026,18:30,Werder Bremen,Leverkusen,3.6,4.17,1.82,1.35,3.07
+E0,13/12/2026,19:00,Crystal Palace,Man United,3.08,3.74,2.11,1.51,2.47
+N1,13/12/2026,19:00,Ajax,Cambuur,1.34,5.62,6.63,1.24,3.71
+F1,13/12/2026,19:45,Lyon,Marseille,2.15,3.54,3.1,1.68,2.1
+I1,13/12/2026,19:45,Napoli,Milan,2.25,3.37,3.1,1.76,1.98
+SP1,13/12/2026,20:00,Real Madrid,Osasuna,1.12,9.04,16.13,1.27,3.54
+P1,13/12/2026,20:30,Porto,Estrela,1.14,7.54,15.44,1.48,2.51
+T1,14/12/2026,17:00,Gaziantep,Besiktas,5.48,4.45,1.47,1.48,2.5
+I1,14/12/2026,17:30,Atalanta,Genoa,1.79,3.81,4.09,1.65,2.16
+I1,14/12/2026,19:45,Juventus,Monza,1.41,4.73,7.09,1.68,2.11
+E0,14/12/2026,20:00,Hull,Tottenham,4.51,3.69,1.74,1.87,1.86
+SP1,14/12/2026,20:00,Espanol,Celta,2.55,3.15,2.8,2.07,1.7
+P1,14/12/2026,20:15,Benfica,Sp Braga,1.44,4.48,6.17,1.55,2.33
