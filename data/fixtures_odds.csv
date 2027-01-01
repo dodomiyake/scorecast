@@ -1,225 +1,62 @@
 Div,Date,Time,HomeTeam,AwayTeam,AvgH,AvgD,AvgA,AvgO25,AvgU25
-E0,01/01/2027,20:00,Leeds,Everton,,,,,
-E1,01/01/2027,TBC,Birmingham,Portsmouth,,,,,
-E1,01/01/2027,TBC,Bristol City,West Ham,,,,,
-E1,01/01/2027,TBC,Burnley,Sheffield United,,,,,
-E1,01/01/2027,TBC,Derby,Blackburn,,,,,
-E1,01/01/2027,TBC,Middlesbrough,Preston,,,,,
-E1,01/01/2027,TBC,Millwall,Wolves,,,,,
-E1,01/01/2027,TBC,Norwich,Lincoln,,,,,
-E1,01/01/2027,TBC,Southampton,Cardiff,,,,,
-E1,01/01/2027,TBC,Swansea,Charlton,,,,,
-E1,01/01/2027,TBC,Watford,QPR,,,,,
-E1,01/01/2027,TBC,West Brom,Stoke,,,,,
-E1,01/01/2027,TBC,Wrexham,Bolton,,,,,
-E0,02/01/2027,12:30,Brighton,Man United,,,,,
-SC0,02/01/2027,12:30,Dundee,Dundee United,,,,,
-E0,02/01/2027,15:00,Arsenal,Ipswich,,,,,
-E0,02/01/2027,15:00,Brentford,Crystal Palace,,,,,
-E0,02/01/2027,15:00,Liverpool,Coventry,,,,,
-E0,02/01/2027,15:00,Nott'm Forest,Fulham,,,,,
-E0,02/01/2027,15:00,Sunderland,Hull,,,,,
-SC0,02/01/2027,15:00,Falkirk,Hibernian,,,,,
-SC0,02/01/2027,15:00,Hearts,Kilmarnock,,,,,
-SC0,02/01/2027,15:00,Motherwell,St Johnstone,,,,,
-E0,02/01/2027,17:30,Bournemouth,Aston Villa,,,,,
-F1,02/01/2027,TBC,Brest,Marseille,,,,,
-F1,02/01/2027,TBC,Le Mans,Lyon,,,,,
-F1,02/01/2027,TBC,Lille,Strasbourg,,,,,
-F1,02/01/2027,TBC,Lorient,Auxerre,,,,,
-F1,02/01/2027,TBC,Monaco,Nice,,,,,
-F1,02/01/2027,TBC,Paris FC,Le Havre,,,,,
-F1,02/01/2027,TBC,Toulouse,Angers,,,,,
-F1,02/01/2027,TBC,Troyes,Rennes,,,,,
-SC0,03/01/2027,12:00,Rangers,Celtic,,,,,
-E0,03/01/2027,14:00,Chelsea,Newcastle,,,,,
-SC0,03/01/2027,14:30,St Mirren,Aberdeen,,,,,
-E0,03/01/2027,16:30,Man City,Tottenham,,,,,
-F1,03/01/2027,20:45,Lens,Paris SG,,,,,
-I1,03/01/2027,TBC,Bologna,Juventus,,,,,
-I1,03/01/2027,TBC,Cagliari,Genoa,,,,,
-I1,03/01/2027,TBC,Como,Lecce,,,,,
-I1,03/01/2027,TBC,Fiorentina,Lazio,,,,,
-I1,03/01/2027,TBC,Inter,Sassuolo,,,,,
-I1,03/01/2027,TBC,Monza,Milan,,,,,
-I1,03/01/2027,TBC,Parma,Napoli,,,,,
-I1,03/01/2027,TBC,Roma,Frosinone,,,,,
-I1,03/01/2027,TBC,Torino,Venezia,,,,,
-I1,03/01/2027,TBC,Udinese,Atalanta,,,,,
-SP1,03/01/2027,TBC,Betis,Alaves,,,,,
-SP1,03/01/2027,TBC,Espanol,Barcelona,,,,,
-SP1,03/01/2027,TBC,Levante,Valencia,,,,,
-SP1,03/01/2027,TBC,Malaga,Elche,,,,,
-SP1,03/01/2027,TBC,Real Madrid,Getafe,,,,,
-SP1,03/01/2027,TBC,Sociedad,Osasuna,,,,,
-SP1,03/01/2027,TBC,Vallecano,Ath Madrid,,,,,
-SP1,03/01/2027,TBC,Villarreal,Sevilla,,,,,
-E0,05/01/2027,19:30,Arsenal,Brentford,,,,,
-E0,05/01/2027,19:30,Brighton,Bournemouth,,,,,
-E0,05/01/2027,19:30,Everton,Aston Villa,,,,,
-E0,05/01/2027,19:30,Nott'm Forest,Hull,,,,,
-E0,05/01/2027,20:15,Sunderland,Liverpool,,,,,
-E0,06/01/2027,19:30,Crystal Palace,Chelsea,,,,,
-E0,06/01/2027,19:30,Fulham,Tottenham,,,,,
-E0,06/01/2027,19:30,Ipswich,Coventry,,,,,
-E0,06/01/2027,20:15,Leeds,Man City,,,,,
-I1,06/01/2027,TBC,Atalanta,Como,,,,,
-I1,06/01/2027,TBC,Frosinone,Bologna,,,,,
-I1,06/01/2027,TBC,Genoa,Monza,,,,,
-I1,06/01/2027,TBC,Juventus,Torino,,,,,
-I1,06/01/2027,TBC,Lazio,Inter,,,,,
-I1,06/01/2027,TBC,Lecce,Parma,,,,,
-I1,06/01/2027,TBC,Milan,Fiorentina,,,,,
-I1,06/01/2027,TBC,Napoli,Cagliari,,,,,
-I1,06/01/2027,TBC,Sassuolo,Udinese,,,,,
-I1,06/01/2027,TBC,Venezia,Roma,,,,,
-E0,07/01/2027,20:00,Man United,Newcastle,,,,,
-N1,08/01/2027,20:00,Twente,For Sittard,,,,,
-SC0,09/01/2027,15:00,Aberdeen,Hearts,,,,,
-SC0,09/01/2027,15:00,Celtic,Dundee,,,,,
-SC0,09/01/2027,15:00,Dundee United,Rangers,,,,,
-SC0,09/01/2027,15:00,Hibernian,Motherwell,,,,,
-SC0,09/01/2027,15:00,Kilmarnock,St Mirren,,,,,
-SC0,09/01/2027,15:00,St Johnstone,Falkirk,,,,,
-N1,09/01/2027,16:30,Sparta Rotterdam,Excelsior,,,,,
-N1,09/01/2027,18:45,Zwolle,Utrecht,,,,,
-N1,09/01/2027,20:00,Willem II,Ajax,,,,,
-N1,09/01/2027,21:00,AZ Alkmaar,Heerenveen,,,,,
-D1,09/01/2027,TBC,Dortmund,Mainz,,,,,
-D1,09/01/2027,TBC,FC Koln,Freiburg,,,,,
-D1,09/01/2027,TBC,Hamburg,Leverkusen,,,,,
-D1,09/01/2027,TBC,M'gladbach,Bayern Munich,,,,,
-D1,09/01/2027,TBC,Stuttgart,Augsburg,,,,,
-D1,09/01/2027,TBC,Werder Bremen,Union Berlin,,,,,
-N1,10/01/2027,12:15,Nijmegen,Cambuur,,,,,
-N1,10/01/2027,14:30,Den Haag,Telstar,,,,,
-N1,10/01/2027,14:30,Feyenoord,PSV Eindhoven,,,,,
-N1,10/01/2027,16:45,Groningen,Go Ahead Eagles,,,,,
-I1,10/01/2027,TBC,Bologna,Genoa,,,,,
-I1,10/01/2027,TBC,Cagliari,Sassuolo,,,,,
-I1,10/01/2027,TBC,Como,Lazio,,,,,
-I1,10/01/2027,TBC,Fiorentina,Lecce,,,,,
-I1,10/01/2027,TBC,Inter,Juventus,,,,,
-I1,10/01/2027,TBC,Monza,Frosinone,,,,,
-I1,10/01/2027,TBC,Parma,Venezia,,,,,
-I1,10/01/2027,TBC,Roma,Milan,,,,,
-I1,10/01/2027,TBC,Torino,Atalanta,,,,,
-I1,10/01/2027,TBC,Udinese,Napoli,,,,,
-P1,10/01/2027,TBC,Academico Viseu,Casa Pia,,,,,
-P1,10/01/2027,TBC,Alverca,Maritimo,,,,,
-P1,10/01/2027,TBC,Arouca,Benfica,,,,,
-P1,10/01/2027,TBC,Estrela,Estoril,,,,,
-P1,10/01/2027,TBC,Famalicao,Guimaraes,,,,,
-P1,10/01/2027,TBC,Nacional,Gil Vicente,,,,,
-P1,10/01/2027,TBC,Rio Ave,Moreirense,,,,,
-P1,10/01/2027,TBC,Sp Braga,Porto,,,,,
-P1,10/01/2027,TBC,Sp Lisbon,Santa Clara,,,,,
-SP1,10/01/2027,TBC,Alaves,Sociedad,,,,,
-SP1,10/01/2027,TBC,Ath Bilbao,Villarreal,,,,,
-SP1,10/01/2027,TBC,Elche,Getafe,,,,,
-SP1,10/01/2027,TBC,Espanol,Betis,,,,,
-SP1,10/01/2027,TBC,Osasuna,Barcelona,,,,,
-SP1,10/01/2027,TBC,Real Madrid,Levante,,,,,
-SP1,10/01/2027,TBC,Sevilla,Celta,,,,,
-SP1,10/01/2027,TBC,Valencia,Malaga,,,,,
-D1,13/01/2027,TBC,Augsburg,M'gladbach,,,,,
-D1,13/01/2027,TBC,Bayern Munich,Leverkusen,,,,,
-D1,13/01/2027,TBC,FC Koln,Dortmund,,,,,
-D1,13/01/2027,TBC,Freiburg,Hamburg,,,,,
-D1,13/01/2027,TBC,Mainz,Hoffenheim,,,,,
-D1,13/01/2027,TBC,RB Leipzig,Stuttgart,,,,,
-T1,15/01/2027,17:00,Gaziantep,Galatasaray,,,,,
-B1,15/01/2027,19:45,Beveren,Club Brugge,,,,,
-N1,15/01/2027,20:00,Heerenveen,Sparta Rotterdam,,,,,
-T1,16/01/2027,10:30,Rizespor,Genclerbirligi,,,,,
-T1,16/01/2027,13:00,Corum,Konyaspor,,,,,
-B1,16/01/2027,15:00,Lommel SK,Anderlecht,,,,,
-E0,16/01/2027,15:00,Aston Villa,Man United,,,,,
-E0,16/01/2027,15:00,Bournemouth,Ipswich,,,,,
-E0,16/01/2027,15:00,Brentford,Brighton,,,,,
-E0,16/01/2027,15:00,Chelsea,Sunderland,,,,,
-E0,16/01/2027,15:00,Coventry,Everton,,,,,
-E0,16/01/2027,15:00,Hull,Arsenal,,,,,
-E0,16/01/2027,15:00,Liverpool,Crystal Palace,,,,,
-E0,16/01/2027,15:00,Man City,Nott'm Forest,,,,,
-E0,16/01/2027,15:00,Newcastle,Fulham,,,,,
-E0,16/01/2027,15:00,Tottenham,Leeds,,,,,
-T1,16/01/2027,16:00,Fenerbahce,Amedspor,,,,,
-N1,16/01/2027,16:30,Telstar,Nijmegen,,,,,
-B1,16/01/2027,17:15,St. Gilloise,RAAL La Louviere,,,,,
-N1,16/01/2027,18:45,Excelsior,Feyenoord,,,,,
-B1,16/01/2027,19:45,Antwerp,Mechelen,,,,,
-B1,16/01/2027,19:45,Westerlo,Kortrijk,,,,,
-N1,16/01/2027,20:00,Den Haag,Zwolle,,,,,
-N1,16/01/2027,21:00,For Sittard,PSV Eindhoven,,,,,
-D1,16/01/2027,TBC,Dortmund,Freiburg,,,,,
-D1,16/01/2027,TBC,Ein Frankfurt,Bayern Munich,,,,,
-D1,16/01/2027,TBC,Hamburg,Augsburg,,,,,
-D1,16/01/2027,TBC,Hoffenheim,RB Leipzig,,,,,
-D1,16/01/2027,TBC,M'gladbach,Union Berlin,,,,,
-D1,16/01/2027,TBC,Stuttgart,Mainz,,,,,
-E1,16/01/2027,TBC,Blackburn,West Brom,,,,,
-E1,16/01/2027,TBC,Bolton,Southampton,,,,,
-E1,16/01/2027,TBC,Cardiff,Middlesbrough,,,,,
-E1,16/01/2027,TBC,Charlton,Watford,,,,,
-E1,16/01/2027,TBC,Lincoln,Millwall,,,,,
-E1,16/01/2027,TBC,Portsmouth,Norwich,,,,,
-E1,16/01/2027,TBC,Preston,Wrexham,,,,,
-E1,16/01/2027,TBC,QPR,Birmingham,,,,,
-E1,16/01/2027,TBC,Sheffield United,Bristol City,,,,,
-E1,16/01/2027,TBC,Stoke,Derby,,,,,
-E1,16/01/2027,TBC,West Ham,Swansea,,,,,
-E1,16/01/2027,TBC,Wolves,Burnley,,,,,
-F1,16/01/2027,TBC,Angers,Paris SG,,,,,
-F1,16/01/2027,TBC,Auxerre,Troyes,,,,,
-F1,16/01/2027,TBC,Lyon,Lorient,,,,,
-F1,16/01/2027,TBC,Marseille,Lille,,,,,
-F1,16/01/2027,TBC,Monaco,Brest,,,,,
-F1,16/01/2027,TBC,Nice,Le Havre,,,,,
-F1,16/01/2027,TBC,Paris FC,Toulouse,,,,,
-F1,16/01/2027,TBC,Rennes,Lens,,,,,
-F1,16/01/2027,TBC,Strasbourg,Le Mans,,,,,
-T1,17/01/2027,10:30,Kocaelispor,Kasimpasa,,,,,
-T1,17/01/2027,10:30,Rizespor,Genclerbirligi,,,,,
-N1,17/01/2027,12:15,Utrecht,Twente,,,,,
-B1,17/01/2027,12:30,St Truiden,Standard,,,,,
-T1,17/01/2027,13:00,Alanyaspor,Buyuksehyr,,,,,
-T1,17/01/2027,13:00,Erzurumspor,Trabzonspor,,,,,
-T1,17/01/2027,13:00,Eyupspor,Samsunspor,,,,,
-N1,17/01/2027,14:30,Ajax,Groningen,,,,,
-N1,17/01/2027,14:30,Go Ahead Eagles,AZ Alkmaar,,,,,
-B1,17/01/2027,15:00,Cercle Brugge,Genk,,,,,
-T1,17/01/2027,16:00,Goztep,Besiktas,,,,,
-N1,17/01/2027,16:45,Cambuur,Willem II,,,,,
-B1,17/01/2027,17:30,Charleroi,Gent,,,,,
-B1,17/01/2027,18:15,Waregem,Oud-Heverlee Leuven,,,,,
-I1,17/01/2027,TBC,Atalanta,Roma,,,,,
-I1,17/01/2027,TBC,Cagliari,Como,,,,,
-I1,17/01/2027,TBC,Juventus,Genoa,,,,,
-I1,17/01/2027,TBC,Lazio,Bologna,,,,,
-I1,17/01/2027,TBC,Lecce,Udinese,,,,,
-I1,17/01/2027,TBC,Milan,Torino,,,,,
-I1,17/01/2027,TBC,Napoli,Fiorentina,,,,,
-I1,17/01/2027,TBC,Parma,Inter,,,,,
-I1,17/01/2027,TBC,Sassuolo,Monza,,,,,
-I1,17/01/2027,TBC,Venezia,Frosinone,,,,,
-P1,17/01/2027,TBC,Academico Viseu,Benfica,,,,,
-P1,17/01/2027,TBC,Alverca,Porto,,,,,
-P1,17/01/2027,TBC,Arouca,Guimaraes,,,,,
-P1,17/01/2027,TBC,Casa Pia,Maritimo,,,,,
-P1,17/01/2027,TBC,Famalicao,Estoril,,,,,
-P1,17/01/2027,TBC,Nacional,Santa Clara,,,,,
-P1,17/01/2027,TBC,Rio Ave,Gil Vicente,,,,,
-P1,17/01/2027,TBC,Sp Braga,Moreirense,,,,,
-P1,17/01/2027,TBC,Sp Lisbon,Estrela,,,,,
-SP1,17/01/2027,TBC,Ath Madrid,Sociedad,,,,,
-SP1,17/01/2027,TBC,Barcelona,Elche,,,,,
-SP1,17/01/2027,TBC,Celta,Valencia,,,,,
-SP1,17/01/2027,TBC,Getafe,Ath Bilbao,,,,,
-SP1,17/01/2027,TBC,Levante,Espanol,,,,,
-SP1,17/01/2027,TBC,Malaga,Real Madrid,,,,,
-SP1,17/01/2027,TBC,Vallecano,Sevilla,,,,,
-SP1,17/01/2027,TBC,Villarreal,Alaves,,,,,
-T1,18/01/2027,17:00,Alanyaspor,Buyuksehyr,,,,,
-T1,18/01/2027,17:00,Eyupspor,Samsunspor,,,,,
-T1,18/01/2027,17:00,Kocaelispor,Kasimpasa,,,,,
+E1,01/01/2027,12:30,Millwall,Wolves,3.38,3.5,2.06,1.81,1.93
+E1,01/01/2027,15:00,Birmingham,Portsmouth,1.75,3.62,4.51,1.96,1.78
+E1,01/01/2027,15:00,Bristol City,West Ham,4.94,3.92,1.64,1.77,1.97
+E1,01/01/2027,15:00,Derby,Blackburn,2.31,3.4,2.93,1.85,1.88
+E1,01/01/2027,15:00,Middlesbrough,Preston,1.29,5.7,8.92,1.47,2.56
+E1,01/01/2027,15:00,Norwich,Lincoln,1.62,4.06,4.89,1.7,2.08
+E1,01/01/2027,15:00,Southampton,Cardiff,1.94,4.04,3.27,1.3,3.37
+E1,01/01/2027,15:00,Swansea,Charlton,1.54,4.26,5.44,1.64,2.18
+E1,01/01/2027,15:00,Watford,QPR,2.84,3.44,2.35,1.77,1.97
+E1,01/01/2027,15:00,West Brom,Stoke,2.21,3.28,3.23,2.06,1.72
+E1,01/01/2027,15:00,Wrexham,Bolton,1.92,3.48,3.85,1.94,1.8
+E1,01/01/2027,17:30,Burnley,Sheffield United,3.1,3.41,2.22,1.83,1.91
+E0,01/01/2027,20:00,Leeds,Everton,1.79,3.5,4.5,2.01,1.75
+I1,02/01/2027,11:30,Cagliari,Genoa,2.68,2.95,2.83,2.48,1.51
+E0,02/01/2027,12:30,Brighton,Man United,1.8,3.97,3.87,1.5,2.49
+SC0,02/01/2027,12:30,Dundee,Dundee United,2.87,3.54,2.24,1.63,2.19
+SP1,02/01/2027,13:00,Vallecano,Ath Madrid,4.7,3.93,1.67,1.68,2.1
+I1,02/01/2027,14:00,Fiorentina,Lazio,3.51,3.85,1.93,1.56,2.35
+I1,02/01/2027,14:00,Torino,Venezia,2.25,3.25,3.21,1.97,1.78
+E0,02/01/2027,15:00,Arsenal,Ipswich,1.16,7.61,14.19,1.41,2.79
+E0,02/01/2027,15:00,Brentford,Crystal Palace,1.58,4.29,5.06,1.54,2.36
+E0,02/01/2027,15:00,Liverpool,Coventry,1.22,6.6,10.23,1.33,3.21
+E0,02/01/2027,15:00,Nott'm Forest,Fulham,1.88,3.49,4.06,1.95,1.79
+E0,02/01/2027,15:00,Sunderland,Hull,1.99,3.28,3.84,2.18,1.64
+SC0,02/01/2027,15:00,Falkirk,Hibernian,3.02,3.44,2.2,1.75,2
+SC0,02/01/2027,15:00,Hearts,Kilmarnock,1.33,5.39,7.25,1.35,2.98
+SC0,02/01/2027,15:00,Motherwell,St Johnstone,1.97,3.5,3.53,1.77,1.97
+SP1,02/01/2027,15:15,Levante,Valencia,2.57,3.28,2.69,1.94,1.8
+F1,02/01/2027,16:00,Brest,Marseille,2.68,3.54,2.43,1.65,2.16
+I1,02/01/2027,17:00,Roma,Frosinone,1.43,5.31,5.57,1.2,4.3
+E0,02/01/2027,17:30,Bournemouth,Aston Villa,2.26,3.63,2.88,1.58,2.3
+SP1,02/01/2027,17:30,Sociedad,Osasuna,1.62,4.13,4.87,1.59,2.25
+I1,02/01/2027,19:45,Monza,Milan,4.53,3.77,1.73,1.73,2.05
+F1,02/01/2027,20:00,Lorient,Auxerre,1.69,3.65,5.03,2.01,1.75
+F1,02/01/2027,20:00,Monaco,Nice,1.92,3.7,3.59,1.62,2.21
+F1,02/01/2027,20:00,Toulouse,Angers,1.46,4.44,6.17,1.58,2.27
+F1,02/01/2027,20:00,Troyes,Rennes,3.43,3.75,1.96,1.57,2.29
+SP1,02/01/2027,20:00,Espanol,Barcelona,12.63,7.93,1.16,1.26,3.67
+P1,02/01/2027,20:30,Sp Lisbon,Santa Clara,1.32,5.01,8.31,1.62,2.18
+I1,03/01/2027,11:30,Inter,Sassuolo,1.22,6.79,10.45,1.3,3.35
+SC0,03/01/2027,12:00,Rangers,Celtic,1.75,3.91,4.01,1.54,2.37
+SP1,03/01/2027,13:00,Villarreal,Sevilla,1.9,3.78,3.63,1.57,2.29
+E0,03/01/2027,14:00,Chelsea,Newcastle,1.76,3.96,4.11,1.54,2.38
+F1,03/01/2027,14:00,Le Mans,Lyon,3.7,3.46,1.96,1.88,1.85
+I1,03/01/2027,14:00,Como,Lecce,1.25,6.1,10.03,1.46,2.61
+I1,03/01/2027,14:00,Udinese,Atalanta,3.29,3.63,2.06,1.62,2.23
+SC0,03/01/2027,14:30,St Mirren,Aberdeen,2.4,3.4,2.72,1.69,2.07
+SP1,03/01/2027,15:15,Real Madrid,Getafe,1.08,11.25,20.44,1.3,3.36
+P1,03/01/2027,15:30,Moreirense,Academico Viseu,2.55,3.19,2.69,2,1.74
+F1,03/01/2027,16:15,Lille,Strasbourg,1.91,3.49,3.84,1.85,1.88
+F1,03/01/2027,16:15,Paris FC,Le Havre,1.33,5.22,8.11,1.52,2.43
+E0,03/01/2027,16:30,Man City,Tottenham,1.65,4.14,4.59,1.55,2.36
+I1,03/01/2027,17:00,Parma,Napoli,7.22,4.8,1.39,1.63,2.21
+SP1,03/01/2027,17:30,Malaga,Elche,2.48,3.48,2.64,1.69,2.08
+SP1,03/01/2027,17:30,Santander,Ath Bilbao,4.23,4.21,1.69,1.42,2.69
+F1,03/01/2027,19:45,Lens,Paris SG,4.75,4.4,1.58,1.41,2.73
+I1,03/01/2027,19:45,Bologna,Juventus,3.82,3.37,1.97,2.09,1.69
+SP1,03/01/2027,20:00,Celta,La Coruna,1.9,3.44,3.96,2,1.75
+P1,03/01/2027,20:30,Guimaraes,Rio Ave,1.53,4.12,5.43,1.67,2.09
+SP1,04/01/2027,20:00,Betis,Alaves,1.67,4.02,4.59,1.6,2.24
+P1,04/01/2027,20:15,Estoril,Maritimo,2.1,3.4,3.23,1.84,1.88
