@@ -45,6 +45,11 @@ LONG_TO_SHORT = {}
 for _short, _long in N.ALIAS.items():
     LONG_TO_SHORT.setdefault(_long, _short)
 
+# openfootball spells two promoted Spanish sides differently from the
+# historic files, so they need an extra way back to the short name
+LONG_TO_SHORT.setdefault("RC Deportivo La Coruña", "La Coruna")
+LONG_TO_SHORT.setdefault("Real Racing Club de Santander", "Santander")
+
 # bump these each August when the new European season opens
 OF_SEASON = "2026-27"     # openfootball's folder/file naming
 FD_SEASON = "2627"        # football-data.co.uk's mmz4281 folder naming
@@ -128,7 +133,8 @@ def check_mapped(rows, label):
     """Every (date, home, away, hg, ag) row's team names — already SHORT
     names — must resolve via N.historic_key(). Returns (ok_rows, missing)
     rather than raising, so one bad name doesn't take down the whole
-    refresh — it's reported and that division's file is left untouched."""
+    refresh — it's reported and the caller must discard that source, because
+    a season with some teams' matches missing builds a wrong table."""
     ok, missing = [], set()
     for d, h, a, hg, ag in rows:
         hk, ak = N.historic_key(h), N.historic_key(a)
@@ -199,7 +205,64 @@ def refresh_fixtures_odds():
     return True
 
 
-# ---------------------------------------------------------------- openfootball (E0, E1, F1, N1)
+# ---------------------------------------------------------------- choosing a results source
+#
+# Every European division is read from both sources and the more complete one
+# wins. They used to be split by division, and when openfootball stopped
+# publishing 2026/27 scores (September, October for the Premier League) five
+# leagues froze for three months while the run still reported success.
+
+def _iso(d):
+    return tuple(int(x) for x in reversed(d.split("/")))
+
+
+def completeness(rows):
+    """Sort key: more matches first, then the later final date."""
+    return (len(rows), max((_iso(r[0]) for r in rows), default=(0, 0, 0)))
+
+
+def read_rows(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return [tuple(r) for r in csv.reader(fh) if len(r) == 5]
+    except OSError:
+        return []
+
+
+def choose_results(candidates, existing):
+    """Pick (source, rows). Returns (None, existing) rather than going backwards.
+
+    `candidates` is [(source, rows)] in order of preference; a tie keeps the
+    earlier one. A source carrying fewer matches than the file already on disk
+    is an outage or a stale copy, never an improvement.
+    """
+    best = None
+    for source, rows in candidates:
+        if rows and (best is None or completeness(rows) > completeness(best[1])):
+            best = (source, rows)
+    if best is None or len(best[1]) < len(existing):
+        return None, existing
+    return best
+
+
+def refresh_results(div):
+    candidates = []
+    for source, loader in (("football-data.co.uk", fetch_fd_mmz), ("openfootball", fetch_openfootball)):
+        if source == "openfootball" and div not in OF_REPO:
+            continue
+        rows = loader(div)
+        if rows:
+            candidates.append((source, rows))
+    path = os.path.join(DATA, N.CURRENT_STEM[div])
+    source, rows = choose_results(candidates, read_rows(path))
+    if source is None:
+        print(f"  ! {div}: no source is ahead of the {len(rows)} matches on file — keeping them")
+        return
+    write_rows(path, rows)
+    print(f"  {div}: {len(rows)} matches  {rows[0][0]} .. {rows[-1][0]}  ({source})")
+
+
+# ---------------------------------------------------------------- openfootball
 
 OF_REPO = {
     "E0": "https://raw.githubusercontent.com/openfootball/england/master/{s}/1-premierleague.txt",
@@ -267,16 +330,15 @@ def parse_openfootball(text):
     return out
 
 
-def refresh_openfootball(div):
-    url = OF_REPO[div].format(s=OF_SEASON)
+def fetch_openfootball(div):
+    """Played matches as rows, or [] if unavailable or not fully mapped."""
     try:
-        text = fetch(url)
+        text = fetch(OF_REPO[div].format(s=OF_SEASON))
     except Exception as e:
-        print(f"  {div}: fetch failed ({e}) — leaving current file untouched")
-        return
-    matches = parse_openfootball(text)
+        print(f"  {div}: openfootball fetch failed ({e})")
+        return []
     rows, unresolved = [], set()
-    for (y, m, d), h, a, hg, ag in matches:
+    for (y, m, d), h, a, hg, ag in parse_openfootball(text):
         hs, as_ = LONG_TO_SHORT.get(h), LONG_TO_SHORT.get(a)
         if not hs:
             unresolved.add(h)
@@ -285,48 +347,33 @@ def refresh_openfootball(div):
         if hs and as_:
             rows.append((f"{d:02d}/{m:02d}/{y}", hs, as_, hg, ag))
     if unresolved:
-        print(f"  ! {div}: openfootball name(s) with no short-name mapping, dropped: {sorted(unresolved)}")
-    ok, _ = check_mapped(rows, div)
-    if not ok:
-        print(f"  {div}: 0 played matches yet")
-        return
-    write_rows(os.path.join(DATA, N.CURRENT_STEM[div]), ok)
-    print(f"  {div}: {len(ok)} matches  {ok[0][0]} .. {ok[-1][0]}")
+        print(f"  ! {div}: openfootball ignored, no short-name mapping for {sorted(unresolved)}")
+        return []
+    ok, missing = check_mapped(rows, div)
+    return [] if missing else sorted(ok, key=lambda r: _iso(r[0]))
 
 
-# ---------------------------------------------------------------- football-data.co.uk mmz4281 (D1, I1, SP1)
+# ---------------------------------------------------------------- football-data.co.uk mmz4281
 
-def refresh_fd_mmz(div):
+def fetch_fd_mmz(div):
+    """Played matches as rows, or [] if unavailable or not fully mapped."""
     url = f"https://www.football-data.co.uk/mmz4281/{FD_SEASON}/{div}.csv"
     try:
         text = fetch(url)
-    except urllib.error.HTTPError as e:
-        if e.code in (300, 404):
-            print(f"  {div}: season file not published yet")
-        else:
-            print(f"  {div}: fetch failed ({e})")
-        return
     except Exception as e:
-        print(f"  {div}: fetch failed ({e})")
-        return
+        print(f"  {div}: football-data.co.uk fetch failed ({e})")
+        return []
     if not text.lstrip().startswith("Div,") and "Div,Date" not in text[:200]:
-        print(f"  {div}: season file not published yet")
-        return
+        print(f"  {div}: football-data.co.uk season file not published yet")
+        return []
     rows = []
     for r in csv.DictReader(io.StringIO(text)):
-        if not r.get("Date") or r.get("FTHG") in (None, ""):
+        if not r.get("Date") or r.get("FTHG") in (None, "") or r.get("FTAG") in (None, ""):
             continue
         rows.append((r["Date"], r["HomeTeam"].strip(), r["AwayTeam"].strip(),
-                      int(r["FTHG"]), int(r["FTAG"])))
-    if not rows:
-        print(f"  {div}: 0 played matches yet")
-        return
-    rows.sort(key=lambda r: tuple(reversed(r[0].split("/"))))
-    ok, _ = check_mapped(rows, div)
-    if not ok:
-        return
-    write_rows(os.path.join(DATA, N.CURRENT_STEM[div]), ok)
-    print(f"  {div}: {len(ok)} matches  {ok[0][0]} .. {ok[-1][0]}")
+                     int(r["FTHG"]), int(r["FTAG"])))
+    ok, missing = check_mapped(rows, div)
+    return [] if missing else sorted(ok, key=lambda r: _iso(r[0]))
 
 
 # ---------------------------------------------------------------- football-data.co.uk "new" archive (global)
@@ -371,6 +418,9 @@ def refresh_fd_new(div):
     print(f"  {div}: {len(ok)} matches  {ok[0][0]} .. {ok[-1][0]}")
 
 
+EURO_DIVS = ("E0", "E1", "D1", "F1", "N1", "SP1", "I1", "P1", "SC0", "B1", "T1")
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -379,13 +429,9 @@ def main():
     try:
         refresh_fixtures_odds()
 
-        print("\ncurrent season — openfootball")
-        for div in ("E0", "E1", "D1", "F1", "N1", "P1", "SC0"):
-            refresh_openfootball(div)
-
-        print("\ncurrent season — football-data.co.uk mmz4281")
-        for div in ("I1", "SP1", "P1", "SC0", "B1", "T1"):
-            refresh_fd_mmz(div)
+        print("\ncurrent season — European leagues")
+        for div in EURO_DIVS:
+            refresh_results(div)
 
         print("\ncurrent season — football-data.co.uk global archive")
         for div in ("USA", "MEX", "BRA", "ARG", "JPN"):

@@ -122,7 +122,7 @@ function viewToday(state){
 
   h += '<header class="hero">'+U.heroArt()+'<div class="hero-inner">'+
     '<p class="eyebrow"><span class="dot"></span>'+esc(U.fmtLong(day.date))+
-      '<span class="sep">/</span><span class="grey">2026/27, week one</span></p>'+
+      '<span class="sep">/</span><span class="grey">2026/27 season</span></p>'+
     '<h1>'+(best
       ? esc(best.homeShort+' '+best.pred[0]+'–'+best.pred[1]+' '+best.awayShort)+
         ' is the model&rsquo;s firmest call today.'
@@ -236,7 +236,7 @@ function gradedStrip(){
   return '<section class="section"><div class="section-head">'+
     '<div><h2>This season so far</h2>'+
     '<div class="sub">The '+g.length+' matches already played in 2026/27, each predicted by a model '+
-    'that had not seen it. This is the only fully current evidence there is.</div></div>'+
+    'that had not seen it.</div></div>'+
     '<div class="right tnum">'+hits+'/'+g.length+' outcomes &middot; '+ou+'/'+g.length+' over/under</div>'+
     '</div>'+
     '<div class="card" style="padding:6px 14px 14px">'+
@@ -776,8 +776,8 @@ function viewTables(state){
 
   var h = '<div class="wrap"><section class="section" style="margin-top:34px">'+
     '<div class="section-head"><div><h2>League tables</h2>'+
-    '<div class="sub">Standings computed from the same real 2025/26 results the model is fitted on. '+
-    'This is the table as it stood on the last date the source covers &mdash; not a final table.</div>'+
+    '<div class="sub">This season&rsquo;s standings, computed from the same results the model is fitted on. '+
+    'Each table is correct up to its &ldquo;as of&rdquo; date &mdash; it is not a final table.</div>'+
     '</div></div>'+
     '<div class="chiprow" style="margin-bottom:18px" role="group" aria-label="Choose a league">'+
       Object.keys(L).map(function(k){
@@ -787,10 +787,12 @@ function viewTables(state){
     '</div>';
 
   h += '<div class="note" style="margin-bottom:16px"><b>As of '+esc(U.fmtLong(t.asOf))+'.</b> '+
-    'Built from the '+t.matches+' matches the source carries for this division, which stops there. '+
-    'Every team has played '+(lo === hi ? lo : lo+' or '+hi)+
-    ', so the ordinary games-in-hand caveat applies &mdash; and the season ran on past this date. '+
-    'Read it as a mid-season snapshot, which is also exactly what the model was fitted on.</div>';
+    'Built from '+t.matches+' matches played this season. '+
+    (lo === hi ? 'Every team has played '+lo+'.'
+               : 'Teams have played between '+lo+' and '+hi+' matches, so allow for games in hand.')+
+    (((P.freshness || {}).staleLeagues || []).indexOf(div) >= 0
+      ? ' <b>New results have stopped arriving for this league, so this table is out of date.</b>' : '')+
+    '</div>';
 
   h += '<div class="card" style="padding:18px 18px 14px">'+
     '<div class="card-k"><span>'+esc(L[div].name)+'</span>'+
@@ -817,7 +819,7 @@ function viewTables(state){
 
   if (t.recent && t.recent.length){
     h += '<div class="section" style="margin-top:14px"><div class="card">'+
-      '<div class="card-k"><span>Last results in the file</span>'+
+      '<div class="card-k"><span>Latest results</span>'+
       '<span>'+esc(U.fmtShort(t.recent[t.recent.length-1].date))+'</span></div>'+
       '<div class="res">'+t.recent.slice().reverse().map(function(m){
         return '<div class="res-row"><span class="dt">'+esc(U.fmtShort(m.date))+'</span>'+
@@ -970,7 +972,7 @@ function viewMethod(){
     '</div>'+
     '<div class="card"><div class="card-k"><span>What it cannot do</span></div>'+
       '<ul class="why-list">'+
-      ['It has limited 2026/27 data, because limited data exists this early in a season. '+
+      ['It learns only from results, last season and this one. '+
        thisSeasonBlurb().split(" Those ")[0]+
        ' Transfers and managerial changes over the summer are invisible to it.',
        'It knows nothing that is not a past result. No injuries, no team news, no weather, no '+

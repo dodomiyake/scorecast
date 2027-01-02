@@ -34,7 +34,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -69,3 +69,13 @@ jobs:
           VERCEL_ORG_ID: team_LsaGL88Nyd7xBPiX7Do9WynW
           VERCEL_PROJECT_ID: prj_lJnYu5YHChd1vNFdX4kHyfdWQXPj
         run: npx --yes vercel deploy --prod --yes --token="$VERCEL_TOKEN"
+
+      # Runs after the deploy on purpose: the good leagues still go live, and
+      # the red run is what tells someone a results feed has died.
+      - name: Fail if any league has stopped updating
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          stale = json.load(open("data/payload.json"))["freshness"].get("staleLeagues", [])
+          sys.exit(f"stale leagues: {stale}" if stale else 0)
+          PY
