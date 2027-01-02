@@ -23,6 +23,8 @@ jobs:
         run: python3 -m py_compile model/refresh.py model/production_refresh.py model/finalize_payload.py model/site.py
       - name: Regression tests
         run: python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Scores function tests
+        run: node --test tests/scores.test.js
       - name: Install pinned model dependencies
         run: pip install -r requirements.txt
       - name: Full production refresh smoke test

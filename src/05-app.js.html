@@ -152,6 +152,20 @@ document.addEventListener("click", function(e){
   }
 });
 
+/* ---- new scores arrived: redraw in place, keeping scroll and focus ---- */
+
+window.__refresh = function(){
+  if (state.loading || (state.view !== "today" && state.view !== "match")) return;
+  var el = document.activeElement, sel = null;
+  ["data-match","data-day","data-league","data-go"].forEach(function(a){
+    if (!sel && el && el.hasAttribute && el.hasAttribute(a) && document.getElementById("view").contains(el))
+      sel = "["+a+'="'+CSS.escape(el.getAttribute(a))+'"]';
+  });
+  render(true);
+  var back = sel && document.getElementById("view").querySelector(sel);
+  if (back) back.focus({ preventScroll:true });
+};
+
 /* ---- first paint ---- */
 
 readHash();

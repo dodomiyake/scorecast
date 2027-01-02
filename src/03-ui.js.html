@@ -263,7 +263,7 @@ function disclaimer(){
 
 function footer(){
   return '<footer class="foot"><span>Scorecast &middot; Dixon-Coles model, built '+
-    esc(fmtShort(P.built))+' 2026</span>'+
+    esc(fmtShort(P.built))+' '+esc(P.built.slice(0,4))+'</span>'+
     '<span>'+P.backtest.n+' out-of-sample matches scored &middot; 18+</span></footer>';
 }
 

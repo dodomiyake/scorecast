@@ -22,6 +22,13 @@ To pull fresh fixtures, odds, and current-season results before building, run
 `python3 model/refresh.py` instead — it re-fetches everything and rebuilds in one go.
 A scheduled task can run this daily; see `model/refresh.py`'s own docstring.
 
+## Same-day scores
+
+`api/scores.js` is a Vercel function that overlays delayed scores from
+[football-data.org](https://www.football-data.org/) on today's fixtures (not Scotland,
+Belgium or Turkey, which its free plan lacks). It needs `FOOTBALL_DATA_API_KEY` set in
+Vercel. Without it, or from a local file, the page simply shows predictions.
+
 ## What's in it
 
 | View | What it shows |
