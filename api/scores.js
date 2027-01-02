@@ -41,8 +41,9 @@ module.exports = async function handler(req, res) {
   };
 
   // A query string would be cached separately, so it could be used to get
-  // round the shared minute. Nothing legitimate sends one.
-  if ((req.url || "").includes("?")) {
+  // round the shared minute. Nothing legitimate sends one, except Vercel's own
+  // access token on a private preview.
+  if (process.env.VERCEL_ENV !== "preview" && (req.url || "").includes("?")) {
     res.status(400).json({ ok: false, reason: "no parameters accepted" });
     return;
   }
