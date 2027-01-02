@@ -35,9 +35,17 @@ function flagFor(f){
 
 function teamLine(f, which){
   var name = which === "h" ? f.home : f.away;
-  var g = which === "h" ? f.pred[0] : f.pred[1];
+  var s = window.__S.of(f);
   return '<span class="fx-team">'+U.crest(name)+
-    '<span class="nm">'+esc(name)+'</span></span>';
+    '<span class="nm">'+esc(name)+'</span>'+
+    (s && s.hg !== undefined ? '<span class="actual tnum">'+(which === "h" ? s.hg : s.ag)+'</span>' : "")+'</span>';
+}
+
+/* "Model right", once a match is over */
+function verdictLine(s){
+  if (!s || s.right === undefined) return "";
+  return '<span class="fx-verdict '+(s.right ? "ok" : "no")+'">'+
+    (s.exact ? "Exact score" : s.right ? "Result called right" : "Result missed")+'</span>';
 }
 
 var SHORT_MKT = {
@@ -58,18 +66,32 @@ function marketsLine(f){
 }
 
 function fixtureRow(f){
-  var ml = marketsLine(f);
+  var ml = marketsLine(f), s = window.__S.of(f);
+  var score = s && s.hg !== undefined ? ", "+s.phase.toLowerCase()+" score "+s.hg+"–"+s.ag : "";
   return '<button class="fx" data-match="'+esc(f.id)+'" aria-label="'+
-      esc(f.home+" versus "+f.away+", model predicts "+f.pred[0]+"–"+f.pred[1])+'">'+
-    '<span><span class="fx-time">'+esc(f.time)+'</span></span>'+
+      esc(f.home+" versus "+f.away+", model predicts "+f.pred[0]+"–"+f.pred[1]+score)+'">'+
+    '<span class="fx-when"><span class="fx-time">'+esc(f.time)+'</span>'+
+      (s ? '<span class="fx-phase'+(s.live ? " live" : "")+'">'+esc(s.phase)+'</span>' : "")+'</span>'+
     '<span class="fx-teams">'+teamLine(f,"h")+teamLine(f,"a")+
-      (ml ? '<span class="fx-markets">'+ml+'</span>' : "")+'</span>'+
+      (verdictLine(s) || (ml ? '<span class="fx-markets">'+ml+'</span>' : ""))+'</span>'+
     '<span class="fx-pred tnum">'+f.pred[0]+'&ndash;'+f.pred[1]+'<small>predicted</small></span>'+
     '<span class="fx-prob">'+U.prail(f.probs)+
       '<span class="nums tnum"><span><b>'+pc(f.probs[0])+'</b>%</span>'+
       '<span><b>'+pc(f.probs[1])+'</b>%</span><span><b>'+pc(f.probs[2])+'</b>%</span></span></span>'+
     '<span class="fx-conf">'+U.confChip(f.conf)+'</span>'+
   '</button>';
+}
+
+/* Where the scores come from and how old they are, so nobody reads a delayed
+   score as a live one. */
+function scoresNote(list){
+  if (!window.__S.at() || !list.some(function(f){ return window.__S.of(f); })) return "";
+  var t = new Date(window.__S.at());
+  var miss = Object.keys(list.reduce(function(a,f){
+    if (!window.__S.covered[f.div]) a[L[f.div].name+" ("+L[f.div].country+")"] = 1; return a; }, {}));
+  return ' <b>Scores are delayed</b>, from football-data.org, checked at '+
+    String(t.getHours()).padStart(2,"0")+':'+String(t.getMinutes()).padStart(2,"0")+'.'+
+    (miss.length ? ' None available for '+esc(miss.join(", "))+'.' : "");
 }
 
 function pickCard(f){
@@ -193,7 +215,7 @@ function viewToday(state){
   h += '<section class="section"><div class="section-head">'+
     '<div><h2>'+(state.league === "all" ? "All fixtures" : esc(L[state.league].name))+'</h2>'+
     '<div class="sub">Kick-off times as published by the fixture feed. Select a match for the full '+
-    'market board.</div></div><div class="right tnum">'+list.length+' shown</div></div>';
+    'market board.'+scoresNote(list)+'</div></div><div class="right tnum">'+list.length+' shown</div></div>';
 
   if (!list.length){
     h += '<div class="empty">'+U.emptyPitch()+
@@ -380,10 +402,10 @@ function viewMatch(state){
   var f = card(state.match);
   if (!f) return '<div class="wrap"><div class="empty" style="margin-top:60px">'+U.emptyPitch()+
     '<h3>That match isn&rsquo;t on the card</h3><p>The card covers '+U.fmtShort(U.DATES[0].date)+
-    ' to '+U.fmtShort(U.DATES[U.DATES.length-1].date)+' 2026.</p>'+
+    ' to '+U.fmtShort(U.DATES[U.DATES.length-1].date)+' '+U.DATES[U.DATES.length-1].date.slice(0,4)+'.</p>'+
     '<div class="actions"><button class="btn" data-go="today">Back to fixtures</button></div></div></div>';
 
-  var b = U.confBand(f.conf);
+  var b = U.confBand(f.conf), actual = window.__S.of(f);
   var h = '<div class="wrap">';
   h += '<button class="back" data-go="today">'+
     '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">'+
@@ -395,7 +417,11 @@ function viewMatch(state){
       '<div class="meta">home &middot; xG '+f.lam.toFixed(2)+'</div></div></div>'+
     '<div class="md-score"><span class="k">Predicted score</span>'+
       '<div class="v tnum">'+f.pred[0]+'&ndash;'+f.pred[1]+'</div>'+
-      '<div class="kick">'+esc(L[f.div].name)+' &middot; '+esc(U.fmtShort(f.date))+' '+esc(f.time)+'</div></div>'+
+      '<div class="kick">'+esc(L[f.div].name)+' &middot; '+esc(U.fmtShort(f.date))+' '+esc(f.time)+'</div>'+
+      (actual && actual.hg !== undefined
+        ? '<div class="md-actual tnum">'+esc(actual.phase)+' <b>'+actual.hg+'&ndash;'+actual.ag+'</b>'+
+          verdictLine(actual)+'</div>'
+        : actual ? '<div class="md-actual">'+esc(actual.phase)+'</div>' : "")+'</div>'+
     '<div class="md-side away">'+U.crest(f.away,true)+'<div><div class="nm">'+esc(f.away)+'</div>'+
       '<div class="meta">xG '+f.mu.toFixed(2)+' &middot; away</div></div></div>'+
   '</div>';

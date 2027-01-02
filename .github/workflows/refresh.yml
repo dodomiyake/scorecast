@@ -20,6 +20,7 @@ on:
       - "src/03*.html"
       - "src/04*.html"
       - "src/05*.html"
+      - "api/**"
       - "requirements.txt"
       - "build.sh"
       - ".github/workflows/refresh.yml"

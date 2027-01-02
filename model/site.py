@@ -32,7 +32,7 @@ LEAGUES = {
 }
 
 PARTS = ["01-head.html", "01b-mobile.css.html", "02-data.js.html", "03-ui.js.html",
-         "03b-date-fix.js.html", "04-views.js.html", "04b-empty-today.js.html",
+         "03b-date-fix.js.html", "03c-scores.js.html", "04-views.js.html", "04b-empty-today.js.html",
          "05-app.js.html"]
 
 # Written last: fills the left rail's footer from the payload rather than

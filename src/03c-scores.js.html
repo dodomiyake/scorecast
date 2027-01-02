@@ -1,0 +1,96 @@
+
+<script>
+(function(){
+"use strict";
+/* Same-day scores. The page is built once a day; this lays today's results over
+   it from /api/scores. If that is missing or down, the page is exactly what it
+   was before. */
+var P = window.__P;
+var COVERED = { E0:1, E1:1, D1:1, F1:1, N1:1, SP1:1, I1:1, P1:1 };
+var GENERIC = { fc:1, cf:1, afc:1, ac:1, as:1, sc:1, sv:1, cd:1, ca:1, rc:1, us:1, ss:1, club:1, clube:1,
+  de:1, da:1, do:1, la:1, le:1, the:1, and:1, calcio:1, stade:1, olympique:1 };
+
+function tokens(name){
+  return String(name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .split(/[^a-z]+/).filter(function(t){ return t.length > 1 && !GENERIC[t]; });
+}
+/* share of the card's name found in the feed's; a shared 4-letter stem counts
+   half, which is what joins "Rennes" to "Stade Rennais" */
+function likeness(mine, theirs){
+  var a = tokens(mine), b = tokens(theirs);
+  if (!a.length) return 0;
+  return a.reduce(function(sum, t){
+    if (b.indexOf(t) >= 0) return sum + 1;
+    return sum + (t.length >= 4 && b.some(function(u){ return u.slice(0,4) === t.slice(0,4); }) ? .5 : 0);
+  }, 0) / a.length;
+}
+/* Both sides must match. Teams play once a day, so one wrong name cannot pass. */
+function find(f, list){
+  var best = null, top = 0, tie = false;
+  list.forEach(function(m){
+    if (m.div !== f.div || m.utc.slice(0,10) !== f.date) return;
+    var h = likeness(f.home, m.home), a = likeness(f.away, m.away);
+    if (!h || !a) return;
+    if (h + a > top){ top = h + a; best = m; tie = false; }
+    else if (h + a === top) tie = true;
+  });
+  return tie ? null : best;
+}
+
+var PHASE = { IN_PLAY:"Live", PAUSED:"Half-time", FINISHED:"Full time", AWARDED:"Full time",
+  POSTPONED:"Postponed", SUSPENDED:"Suspended", CANCELLED:"Cancelled" };
+
+var store = { at:null, byId:{} };
+
+function sign(a, b){ return a > b ? 0 : a === b ? 1 : 2; }
+
+function take(body){
+  var byId = {};
+  P.card.forEach(function(f){
+    var m = COVERED[f.div] && find(f, body.matches);
+    if (!m || !PHASE[m.status]) return;
+    var s = { phase: PHASE[m.status], done: m.status === "FINISHED" || m.status === "AWARDED",
+              live: m.status === "IN_PLAY" || m.status === "PAUSED" };
+    if ((s.done || s.live) && m.hg !== null && m.ag !== null){ s.hg = m.hg; s.ag = m.ag; }
+    if (s.done && s.hg !== undefined){
+      var called = f.probs.indexOf(Math.max.apply(null, f.probs));
+      s.exact = f.pred[0] === s.hg && f.pred[1] === s.ag;
+      s.right = called === sign(s.hg, s.ag);
+    }
+    byId[f.id] = s;
+  });
+  var changed = JSON.stringify(byId) !== JSON.stringify(store.byId) || store.at !== body.at;
+  store.byId = byId; store.at = body.at;
+  return changed;
+}
+
+/* Poll only while there is something to follow: from just before the first
+   kick-off of the day until three hours after the last. */
+function active(now){
+  var d = now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
+  var mins = P.card.filter(function(f){ return f.date === d && COVERED[f.div] && /^\d\d:\d\d$/.test(f.time); })
+    .map(function(f){ return +f.time.slice(0,2)*60 + +f.time.slice(3); });
+  if (!mins.length) return false;
+  var at = now.getHours()*60 + now.getMinutes();
+  return at >= Math.min.apply(null, mins) - 5 && at <= Math.max.apply(null, mins) + 180;
+}
+
+function poll(){
+  if (document.hidden || !active(new Date())) return;
+  fetch("/api/scores").then(function(r){ return r.ok ? r.json() : null; }).then(function(body){
+    if (body && body.ok && body.matches && take(body) && window.__refresh) window.__refresh();
+  }).catch(function(){});
+}
+if (/^https?:$/.test(location.protocol)){
+  poll();
+  setInterval(poll, 60000);
+  document.addEventListener("visibilitychange", poll);
+}
+
+window.__S = {
+  of: function(f){ return store.byId[f.id] || null; },
+  at: function(){ return store.at; },
+  covered: COVERED, find: find, take: take
+};
+})();
+</script>
