@@ -1,11 +1,11 @@
 21/08/2026,Arsenal,Coventry,3,0
 22/08/2026,Hull,Man United,2,0
+22/08/2026,Everton,Crystal Palace,2,0
 22/08/2026,Ipswich,Sunderland,2,1
 22/08/2026,Nott'm Forest,Leeds,0,1
-22/08/2026,Everton,Crystal Palace,2,0
 22/08/2026,Brentford,Tottenham,3,0
-23/08/2026,Man City,Bournemouth,2,1
 23/08/2026,Brighton,Aston Villa,4,0
+23/08/2026,Man City,Bournemouth,2,1
 23/08/2026,Newcastle,Liverpool,2,2
 24/08/2026,Fulham,Chelsea,2,3
 28/08/2026,Crystal Palace,Man City,1,4
@@ -13,26 +13,26 @@
 29/08/2026,Bournemouth,Everton,1,1
 29/08/2026,Coventry,Hull,0,1
 29/08/2026,Tottenham,Newcastle,0,2
-30/08/2026,Sunderland,Fulham,1,0
 30/08/2026,Chelsea,Brighton,4,3
 30/08/2026,Leeds,Brentford,1,1
+30/08/2026,Sunderland,Fulham,1,0
 30/08/2026,Man United,Ipswich,5,2
 31/08/2026,Aston Villa,Arsenal,0,1
 04/09/2026,Ipswich,Liverpool,0,2
 05/09/2026,Newcastle,Bournemouth,2,2
-05/09/2026,Nott'm Forest,Tottenham,0,0
-05/09/2026,Man City,Coventry,1,0
-05/09/2026,Brighton,Leeds,1,1
 05/09/2026,Brentford,Sunderland,1,1
+05/09/2026,Brighton,Leeds,1,1
 05/09/2026,Fulham,Crystal Palace,2,3
+05/09/2026,Man City,Coventry,1,0
+05/09/2026,Nott'm Forest,Tottenham,0,0
 05/09/2026,Hull,Aston Villa,0,0
 06/09/2026,Everton,Man United,2,2
 06/09/2026,Arsenal,Chelsea,2,1
-12/09/2026,Crystal Palace,Ipswich,2,3
-12/09/2026,Liverpool,Fulham,0,0
 12/09/2026,Aston Villa,Nott'm Forest,1,2
 12/09/2026,Bournemouth,Brentford,2,2
 12/09/2026,Chelsea,Hull,2,2
+12/09/2026,Crystal Palace,Ipswich,2,3
+12/09/2026,Liverpool,Fulham,0,0
 12/09/2026,Tottenham,Everton,0,0
 12/09/2026,Sunderland,Arsenal,0,2
 13/09/2026,Coventry,Brighton,0,5
@@ -40,8 +40,8 @@
 14/09/2026,Leeds,Newcastle,4,1
 18/09/2026,Brentford,Chelsea,3,0
 19/09/2026,Tottenham,Aston Villa,2,3
-19/09/2026,Everton,Ipswich,1,0
 19/09/2026,Brighton,Arsenal,3,0
+19/09/2026,Everton,Ipswich,1,0
 19/09/2026,Newcastle,Hull,2,1
 19/09/2026,Nott'm Forest,Coventry,0,1
 20/09/2026,Bournemouth,Liverpool,0,1
@@ -49,12 +49,132 @@
 20/09/2026,Man City,Sunderland,5,3
 20/09/2026,Fulham,Man United,1,1
 10/10/2026,Arsenal,Leeds,2,1
-10/10/2026,Sunderland,Brighton,0,2
+10/10/2026,Aston Villa,Brentford,2,2
 10/10/2026,Chelsea,Bournemouth,5,1
 10/10/2026,Ipswich,Fulham,2,1
-10/10/2026,Aston Villa,Brentford,2,2
+10/10/2026,Sunderland,Brighton,0,2
 10/10/2026,Man United,Tottenham,1,1
-11/10/2026,Hull,Everton,2,2
 11/10/2026,Crystal Palace,Nott'm Forest,3,1
+11/10/2026,Hull,Everton,2,2
 11/10/2026,Liverpool,Man City,0,3
 12/10/2026,Coventry,Newcastle,4,1
+17/10/2026,Everton,Chelsea,0,2
+17/10/2026,Brentford,Liverpool,1,2
+17/10/2026,Fulham,Hull,1,0
+17/10/2026,Man City,Ipswich,3,2
+17/10/2026,Newcastle,Aston Villa,0,1
+18/10/2026,Bournemouth,Sunderland,2,0
+18/10/2026,Brighton,Crystal Palace,5,0
+18/10/2026,Leeds,Man United,1,1
+18/10/2026,Nott'm Forest,Arsenal,0,1
+19/10/2026,Tottenham,Coventry,3,1
+23/10/2026,Ipswich,Nott'm Forest,1,1
+24/10/2026,Aston Villa,Man City,2,1
+24/10/2026,Arsenal,Everton,2,0
+24/10/2026,Coventry,Fulham,0,1
+24/10/2026,Chelsea,Tottenham,0,2
+25/10/2026,Crystal Palace,Newcastle,0,2
+25/10/2026,Hull,Brentford,1,1
+25/10/2026,Liverpool,Brighton,2,0
+25/10/2026,Man United,Bournemouth,0,3
+25/10/2026,Sunderland,Leeds,0,0
+31/10/2026,Chelsea,Man United,2,0
+31/10/2026,Bournemouth,Leeds,2,0
+31/10/2026,Brentford,Nott'm Forest,2,0
+31/10/2026,Coventry,Sunderland,3,1
+31/10/2026,Hull,Ipswich,2,2
+31/10/2026,Man City,Brighton,0,1
+31/10/2026,Tottenham,Crystal Palace,2,0
+31/10/2026,Aston Villa,Fulham,1,1
+01/11/2026,Liverpool,Arsenal,0,1
+02/11/2026,Newcastle,Everton,0,1
+06/11/2026,Everton,Coventry,3,1
+07/11/2026,Leeds,Tottenham,1,0
+07/11/2026,Arsenal,Hull,1,0
+07/11/2026,Fulham,Newcastle,1,1
+07/11/2026,Nott'm Forest,Man City,3,1
+08/11/2026,Brighton,Brentford,2,0
+08/11/2026,Crystal Palace,Liverpool,1,3
+08/11/2026,Ipswich,Bournemouth,1,2
+08/11/2026,Sunderland,Chelsea,1,0
+08/11/2026,Man United,Aston Villa,4,4
+21/11/2026,Man City,Fulham,1,1
+21/11/2026,Aston Villa,Sunderland,0,0
+21/11/2026,Bournemouth,Nott'm Forest,2,0
+21/11/2026,Chelsea,Leeds,1,4
+21/11/2026,Coventry,Crystal Palace,3,2
+21/11/2026,Tottenham,Ipswich,2,0
+21/11/2026,Newcastle,Arsenal,2,2
+22/11/2026,Hull,Brighton,2,0
+22/11/2026,Liverpool,Man United,4,0
+23/11/2026,Brentford,Everton,4,0
+27/11/2026,Nott'm Forest,Chelsea,3,2
+28/11/2026,Leeds,Coventry,3,0
+28/11/2026,Man United,Brentford,0,4
+28/11/2026,Ipswich,Aston Villa,2,2
+29/11/2026,Everton,Liverpool,1,1
+29/11/2026,Brighton,Newcastle,0,1
+29/11/2026,Crystal Palace,Hull,2,3
+29/11/2026,Fulham,Bournemouth,1,2
+29/11/2026,Sunderland,Tottenham,0,2
+29/11/2026,Arsenal,Man City,2,2
+01/12/2026,Coventry,Ipswich,2,0
+02/12/2026,Chelsea,Crystal Palace,2,1
+02/12/2026,Hull,Nott'm Forest,1,1
+02/12/2026,Liverpool,Sunderland,2,1
+02/12/2026,Man City,Leeds,2,0
+02/12/2026,Aston Villa,Everton,2,1
+02/12/2026,Bournemouth,Brighton,0,0
+02/12/2026,Brentford,Arsenal,1,1
+02/12/2026,Newcastle,Man United,2,1
+03/12/2026,Tottenham,Fulham,1,1
+05/12/2026,Chelsea,Liverpool,3,0
+05/12/2026,Aston Villa,Crystal Palace,3,3
+05/12/2026,Bournemouth,Hull,0,2
+05/12/2026,Leeds,Ipswich,2,1
+05/12/2026,Man United,Coventry,3,1
+05/12/2026,Nott'm Forest,Brighton,0,0
+05/12/2026,Brentford,Man City,1,1
+06/12/2026,Everton,Fulham,2,2
+06/12/2026,Newcastle,Sunderland,0,1
+06/12/2026,Tottenham,Arsenal,1,1
+12/12/2026,Fulham,Brentford,0,2
+12/12/2026,Ipswich,Newcastle,0,3
+12/12/2026,Liverpool,Leeds,0,0
+12/12/2026,Man City,Chelsea,3,3
+13/12/2026,Arsenal,Bournemouth,4,1
+13/12/2026,Brighton,Everton,2,1
+13/12/2026,Sunderland,Nott'm Forest,2,2
+13/12/2026,Coventry,Aston Villa,0,6
+13/12/2026,Crystal Palace,Man United,2,1
+14/12/2026,Hull,Tottenham,2,0
+19/12/2026,Brentford,Newcastle,1,4
+19/12/2026,Bournemouth,Coventry,1,1
+19/12/2026,Leeds,Fulham,3,0
+19/12/2026,Man City,Hull,2,1
+19/12/2026,Liverpool,Tottenham,2,1
+20/12/2026,Brighton,Ipswich,4,0
+20/12/2026,Nott'm Forest,Everton,2,1
+20/12/2026,Sunderland,Crystal Palace,2,2
+20/12/2026,Arsenal,Man United,3,2
+21/12/2026,Chelsea,Aston Villa,0,2
+26/12/2026,Aston Villa,Leeds,2,0
+26/12/2026,Everton,Sunderland,0,2
+26/12/2026,Fulham,Brighton,0,4
+26/12/2026,Ipswich,Brentford,0,0
+26/12/2026,Tottenham,Bournemouth,1,0
+26/12/2026,Hull,Liverpool,1,1
+26/12/2026,Newcastle,Man City,1,2
+27/12/2026,Coventry,Chelsea,1,3
+27/12/2026,Man United,Nott'm Forest,2,0
+27/12/2026,Crystal Palace,Arsenal,1,1
+29/12/2026,Hull,Leeds,0,5
+29/12/2026,Tottenham,Brighton,1,1
+29/12/2026,Everton,Man City,0,0
+30/12/2026,Coventry,Brentford,1,3
+30/12/2026,Crystal Palace,Bournemouth,0,2
+30/12/2026,Fulham,Arsenal,1,2
+30/12/2026,Man United,Sunderland,2,0
+30/12/2026,Newcastle,Nott'm Forest,2,2
+30/12/2026,Aston Villa,Liverpool,2,5
+30/12/2026,Ipswich,Chelsea,0,4
