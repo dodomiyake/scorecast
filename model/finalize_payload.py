@@ -11,7 +11,7 @@ import csv
 import json
 import os
 import sys
-from datetime import datetime
+from datetime import date, datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import names as N
@@ -131,6 +131,25 @@ def current_tables():
     return tables
 
 
+# A league that has gone this long without a result during the season is a
+# dead feed, not a quiet spell: the longest planned gap is the winter break,
+# a little over three weeks.
+STALE_AFTER_DAYS = 28
+EURO_DIVS = ("E0", "E1", "D1", "F1", "N1", "SP1", "I1", "P1", "SC0", "B1", "T1")
+
+
+def stale_leagues(tables, today):
+    """European divisions whose results have stopped arriving mid-season."""
+    if not (today.month >= 10 or today.month <= 4):
+        return []                        # opening weeks and the summer break
+    out = []
+    for div in EURO_DIVS:
+        as_of = tables.get(div, {}).get("asOf")
+        if not as_of or (today - date.fromisoformat(as_of)).days > STALE_AFTER_DAYS:
+            out.append(div)
+    return out
+
+
 def load_refresh_status():
     try:
         with open(STATUS_PATH, encoding="utf-8") as fh:
@@ -153,6 +172,9 @@ def main():
         div: table["asOf"] for div, table in tables.items()
     }
 
+    stale = stale_leagues(tables, date.today())
+    payload["freshness"]["staleLeagues"] = stale
+
     as_of = [table["asOf"] for table in tables.values() if table["asOf"]]
     payload["freshness"]["currentResultsAsOf"] = max(as_of) if as_of else None
 
@@ -160,6 +182,8 @@ def main():
         json.dump(payload, fh, separators=(",", ":"))
 
     print("finalized payload with current-season league tables")
+    for div in stale:
+        print(f"::error::{div} results are stale: last match on file {tables[div]['asOf']}")
     if payload["freshness"].get("fixtures", {}).get("state") == "cached":
         print("  ! fixture source degraded; last-known-good fixture file retained")
 

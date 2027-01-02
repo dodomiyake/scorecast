@@ -182,6 +182,11 @@ ALIAS = {
     "Heidenheim": "1. FC Heidenheim 1846",
     "Hoffenheim": "TSG 1899 Hoffenheim",
     "FC Koln": "1. FC Köln",
+    # promoted for 2026/27. Without these every match involving them was
+    # silently dropped, leaving a 15-team Bundesliga table.
+    "Schalke 04": "FC Schalke 04",
+    "Paderborn": "SC Paderborn 07",
+    "Elversberg": "SV 07 Elversberg",
     "Leverkusen": "Bayer 04 Leverkusen",
     "Mainz": "1. FSV Mainz 05",
     "M'gladbach": "Borussia Mönchengladbach",

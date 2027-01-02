@@ -46,9 +46,9 @@ Série A, Argentina's Liga Profesional, Japan's J1 League.
 
 - **Full-season results** — [football-data.co.uk](https://www.football-data.co.uk/), one
   complete 2025/26 (or equivalent) season per league, reconciled before use.
-- **Current-season results** — [openfootball](https://github.com/openfootball) for the
-  European leagues it covers (fresher than football-data.co.uk early in a season),
-  football-data.co.uk directly for the rest.
+- **Current-season results** — football-data.co.uk, compared on every run with
+  [openfootball](https://github.com/openfootball) where it covers the league. The more
+  complete copy wins, and neither may replace a file with fewer matches than it holds.
 - **Fixtures and odds** — football-data.co.uk's live fixture feed, priced leagues only.
 
 ## Honest limits

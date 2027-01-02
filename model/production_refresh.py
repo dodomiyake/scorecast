@@ -44,9 +44,8 @@ OPENFOOTBALL_FIXTURES = {
     "B1": "https://raw.githubusercontent.com/openfootball/belgium/master/{s}/be1.txt",
 }
 
-# The legacy refresh already uses OpenFootball for five leagues. Add Spain and
-# Italy at runtime so their played results can stay current even while the
-# football-data.co.uk season CSVs are unavailable.
+# Give Spain and Italy an OpenFootball copy too, so refresh.py has a second
+# source to compare when the football-data.co.uk season CSVs are unavailable.
 OPENFOOTBALL_RESULTS_EXTRA = {
     "SP1": OPENFOOTBALL_FIXTURES["SP1"],
     "I1": OPENFOOTBALL_FIXTURES["I1"],
@@ -401,16 +400,10 @@ def main():
         fallback_error = exc
         print(f"  ! fixture fallbacks unavailable: {type(exc).__name__}: {exc}")
 
-    # Add OpenFootball result coverage for Spain and Italy before the normal
-    # refresh. If the bookmaker-provider result CSVs work, they still win later.
     R.OF_REPO.update(OPENFOOTBALL_RESULTS_EXTRA)
 
     base_fetch = R.fetch
     R.fetch = make_provider_aware_fetch(base_fetch)
-
-    print("\ncurrent season — OpenFootball extra coverage")
-    for div in ("SP1", "I1"):
-        R.refresh_openfootball(div)
 
     # Guard against a 200 response whose fixture body is itself stale. The
     # original refresh is allowed to try the odds feed; if it writes no future
