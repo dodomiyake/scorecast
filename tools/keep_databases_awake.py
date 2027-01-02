@@ -3,9 +3,9 @@
 Supabase pauses free projects after about a week without enough queries, which
 took several live demos down. This runs a few one-row reads against each one.
 
-It stores no keys. Each site already ships its public ("anon"/"publishable")
-key in its own JavaScript, and that is read fresh on every run, so rotating a
-key needs no change here. Row-level security applies as it does to any visitor;
+It stores no keys. Two sites ship their public ("anon"/"publishable") key in
+their own JavaScript, which is read fresh on every run, so rotating a key needs
+no change here. The third is checked through a page that reads its database. Row-level security applies as it does to any visitor;
 nothing is written, and no returned data is printed.
 
 It lives in this repository because GitHub switches off scheduled jobs in public
@@ -25,7 +25,9 @@ APPS = [
     {"name": "RentCheck", "site": "https://rentcheck-three.vercel.app",
      "ref": "hxqjxisttfydzhtkwehn", "tables": ["entitlements", "saved_properties"]},
     {"name": "Feyse Clothing Labels", "site": "https://feyseclothinglabel.vercel.app",
-     "ref": "tjtdynzxxncjbhzenqja", "tables": ["products", "business_settings"]},
+     # Its public pages never load the key, but this one reads the products
+     # table on every visit and only shows these links when that worked.
+     "page": "/products", "proof": "Request this"},
     {"name": "FeyseFit", "site": "https://feysefit.vercel.app",
      "ref": "beqkjbveqxiozdqpwywi", "tables": ["marketplace_designers", "designer_profiles"]},
 ]
@@ -83,7 +85,20 @@ def find_key(app):
     return None
 
 
+def check_page(app):
+    for _ in range(QUERIES):
+        status, html = get(app["site"] + app["page"])
+        if status != 200:
+            return f"{app['page']} returned HTTP {status}"
+        if app["proof"] not in html:
+            return f"{app['page']} loaded without its data; the database may be paused"
+        time.sleep(2)
+    return None
+
+
 def check(app):
+    if "page" in app:
+        return check_page(app)
     key = find_key(app)
     if not key:
         return "could not find the site's public key (is the site up?)"
