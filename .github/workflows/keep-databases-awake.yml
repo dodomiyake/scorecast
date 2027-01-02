@@ -1,0 +1,24 @@
+name: Keep demo databases awake
+
+# Not part of Scorecast itself. See tools/keep_databases_awake.py for why it is
+# here. A failed run means a demo's database needs looking at.
+
+on:
+  schedule:
+    - cron: "41 5,13,21 * * *"
+  workflow_dispatch: {}
+  push:
+    paths:
+      - "tools/keep_databases_awake.py"
+      - ".github/workflows/keep-databases-awake.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/keep_databases_awake.py
